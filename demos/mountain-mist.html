@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>শুভ্র ও কুহেলি — পাহাড়ের মেঘ · Signature | Atithi</title>
+<meta name="description" content="পাহাড়ি রাস্তা ধরে মেঘের ভেতর দিয়ে এগিয়ে যান — শুভ্র ও কুহেলির মেঘের ওপরে বিয়ের জীবন্ত আমন্ত্রণ, Atithi Signature">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Noto+Serif+Bengali:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#123332;--pine:#1b4d4a;--teal:#177a72;--maroon:#7a1c2e;--gold:#f2b84b;--cream:#fff8ec;--ink:#26332e}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{font-family:'Hind Siliguri',system-ui,sans-serif;background:#f6c98f;color:var(--ink);overflow:hidden}
+h1,h2,h3,.serif{font-family:'Noto Serif Bengali',Georgia,serif}
+button{font:inherit;cursor:pointer}
+[hidden]{display:none!important}
+/* ===== one continuous living world: dawn sky, cloud sea, pine hill road ===== */
+.viewport{position:fixed;inset:0;overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.viewport.dragging{cursor:grabbing}
+.bg-track,.track,.fore-track{position:absolute;top:0;left:0;height:100dvh;will-change:transform;backface-visibility:hidden}
+.bg-track{width:1050vw;background:linear-gradient(180deg,#7fb6c4 0%,#cfe3d8 26%,#f8cf9a 44%,#fff3dc 56%,#8fb3a4 64%,#2c5a52 82%,#173f3c 100%)}
+.sun{position:absolute;top:26dvh;width:17dvh;height:17dvh;border-radius:50%;background:radial-gradient(circle,#fff8dc,#f2b84b 52%,rgba(242,184,75,0) 72%);animation:sunPulse 6s ease-in-out infinite alternate}
+@keyframes sunPulse{from{transform:scale(1);opacity:.9}to{transform:scale(1.09);opacity:1}}
+.ridge{position:absolute;left:0;right:0;pointer-events:none;background-repeat:repeat-x}
+.ridge.far{top:36dvh;height:27dvh;opacity:.5;background-image:linear-gradient(135deg,transparent 49.4%,#3d6b74 50%),linear-gradient(225deg,transparent 49.4%,#3d6b74 50%);background-size:300px 100%}
+.ridge.near{top:47dvh;height:24dvh;opacity:.62;background-image:linear-gradient(135deg,transparent 49.4%,#1f514c 50%),linear-gradient(225deg,transparent 49.4%,#1f514c 50%);background-size:210px 100%}
+/* drifting clouds at every depth */
+.cloud{position:absolute;pointer-events:none;border-radius:999px;background:radial-gradient(ellipse 55% 90% at 34% 62%,rgba(255,251,240,.96) 58%,rgba(255,251,240,0) 72%),radial-gradient(ellipse 48% 100% at 62% 48%,rgba(255,248,232,.95) 55%,rgba(255,248,232,0) 72%),radial-gradient(ellipse 90% 62% at 50% 78%,rgba(255,244,220,.9) 58%,rgba(255,244,220,0) 75%);animation:drift ease-in-out infinite alternate;will-change:transform}
+@keyframes drift{from{transform:translate3d(-3.5vw,0,0)}to{transform:translate3d(3.5vw,-1.2dvh,0)}}
+.track{width:1780vw}
+.cloudsea{position:absolute;left:0;right:0;top:57dvh;height:24dvh;pointer-events:none;opacity:.88;background:radial-gradient(ellipse 260px 74px at 140px 62%,rgba(255,250,238,.96) 56%,transparent 72%),radial-gradient(ellipse 330px 92px at 430px 44%,rgba(255,246,226,.94) 54%,transparent 72%),radial-gradient(ellipse 220px 66px at 700px 70%,rgba(255,252,244,.95) 56%,transparent 72%);background-size:820px 100%;background-repeat:repeat-x;animation:seaDrift 11s ease-in-out infinite alternate}
+@keyframes seaDrift{from{transform:translateX(-1.6vw)}to{transform:translateX(1.6vw)}}
+.forest{position:absolute;left:0;right:0;bottom:11dvh;height:22dvh;pointer-events:none;background:linear-gradient(180deg,rgba(23,63,60,0),rgba(23,63,60,.82) 72%,#123332)}
+.road{position:absolute;left:0;right:0;bottom:0;height:13dvh;pointer-events:none;border-top:4px solid rgba(255,248,236,.85);background:repeating-linear-gradient(90deg,rgba(255,236,190,.95) 0 54px,transparent 54px 112px) 0 56%/100% 6px no-repeat,radial-gradient(ellipse 60px 14px at 70px 28%,rgba(255,240,210,.28) 58%,transparent 70%),linear-gradient(180deg,#7d6a58,#4c4038);background-size:auto,190px 100%,auto;background-repeat:no-repeat,repeat-x,no-repeat}
+.pine{position:absolute;z-index:2;transform:translateX(-50%);transform-origin:50% 100%;animation:pineSway 4.8s ease-in-out infinite alternate;pointer-events:none;text-shadow:0 8px 16px rgba(18,51,50,.45)}
+@keyframes pineSway{from{transform:translateX(-50%) rotate(-1.3deg)}to{transform:translateX(-50%) rotate(1.3deg)}}
+.garland{position:absolute;top:0;height:28px;pointer-events:none;background:radial-gradient(circle at 10px 11px,#ffb703 5.5px,#e4572e 7px,transparent 8.5px);background-size:21px 24px;background-repeat:repeat-x;animation:swayTop 5s ease-in-out infinite alternate;transform-origin:top}
+@keyframes swayTop{from{transform:rotate(.25deg)}to{transform:rotate(-.25deg)}}
+.obj{position:absolute;z-index:3;transform:translateX(-50%)}
+[data-r]{opacity:0}
+.scene{top:6.5dvh;width:min(82vw,430px);text-align:center}
+.scene .frame{border-radius:999px 999px 18px 18px;overflow:hidden;border:5px solid #fff6e2;outline:2px solid var(--teal);height:57dvh;background:var(--deep)}
+.scene img{width:100%;height:100%;object-fit:cover;animation:kenburns 18s ease-in-out infinite alternate;will-change:transform}
+@keyframes kenburns{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.12) translateY(-2.5%)}}
+.scene .cap{margin:12px auto 0;width:fit-content;max-width:92%;background:rgba(255,248,236,.95);border:1px solid var(--gold);border-radius:16px;padding:9px 18px;font-size:15.5px;line-height:1.55}
+.scene .cap b{font-family:'Noto Serif Bengali',serif;color:var(--pine);font-size:19px;display:block}
+.title-obj{top:12dvh;width:min(92vw,560px);text-align:center;color:var(--cream);text-shadow:0 3px 20px rgba(18,51,50,.8)}
+.title-obj .om{color:#ffe9b8;font-size:15px}
+.title-obj h1{font-size:clamp(44px,13vw,72px);font-weight:900;line-height:1.18;margin:10px 0}
+.title-obj h1 span{color:var(--gold)}
+.title-obj p{font-size:18px}
+.date-line{font-family:'Noto Serif Bengali',serif;color:var(--gold);font-weight:700;font-size:20px;margin-top:14px}
+.guest-pill{display:none;margin:14px auto 0;width:fit-content;color:#ffe9b8;border:1px solid var(--gold);border-radius:999px;padding:7px 18px;background:rgba(18,51,50,.62);text-shadow:none}
+.guest-pill.show{display:block}
+.hero-img{position:absolute;left:0;top:0;width:135vw;height:100dvh;object-fit:cover;object-position:center 30%;-webkit-mask-image:linear-gradient(90deg,#000 78%,transparent 99%);mask-image:linear-gradient(90deg,#000 78%,transparent 99%)}
+.hero-shade{position:absolute;left:0;top:0;width:135vw;height:100dvh;background:linear-gradient(180deg,rgba(18,51,50,.36),transparent 35%,transparent 55%,rgba(18,51,50,.56));-webkit-mask-image:linear-gradient(90deg,#000 78%,transparent 99%);mask-image:linear-gradient(90deg,#000 78%,transparent 99%)}
+/* in-world swinging wooden signs */
+.sign{top:15dvh;text-align:center;z-index:4;pointer-events:none}
+.sign .board{display:inline-block;background:linear-gradient(180deg,#8a5a33,#6b4226);color:#ffeec9;border:3px solid #4c2f1a;border-radius:12px;padding:12px 22px;font-family:'Noto Serif Bengali',serif;font-size:21px;font-weight:700;animation:swing 4.5s ease-in-out infinite alternate;transform-origin:50% -46px;position:relative;box-shadow:0 10px 22px rgba(18,51,50,.35)}
+.sign .board::before{content:"";position:absolute;left:50%;top:-48px;width:2px;height:48px;background:rgba(18,51,50,.6)}
+.sign .board small{display:block;font-family:'Hind Siliguri',sans-serif;font-size:13px;font-weight:400}
+.sign.teal .board{background:linear-gradient(180deg,#1d6a63,#144e4a);border-color:var(--gold)}
+.sign.maroon .board{background:linear-gradient(180deg,#8a2438,#5c1220);border-color:var(--gold)}
+@keyframes swing{from{transform:rotate(-2.4deg)}to{transform:rotate(2.4deg)}}
+.steam{position:absolute;left:50%;top:-34px;font-size:22px;animation:steamUp 2.6s ease-in-out infinite;pointer-events:none}
+@keyframes steamUp{0%{transform:translate(-50%,6px) scale(.8);opacity:0}35%{opacity:.95}100%{transform:translate(-38%,-26px) scale(1.25);opacity:0}}
+.jeep{bottom:11dvh;font-size:62px;z-index:4;animation:jeepBob 1.15s ease-in-out infinite alternate;pointer-events:none;text-shadow:0 6px 14px rgba(18,51,50,.4)}
+@keyframes jeepBob{from{transform:translateX(-50%) translateY(0) rotate(-1.4deg)}to{transform:translateX(-50%) translateY(-7px) rotate(1.4deg)}}
+.lamp{width:30px;height:44px;z-index:2;pointer-events:none}
+.lamp i{display:block;width:100%;height:100%;border-radius:46% 46% 42% 42%/38% 38% 52% 52%;background:radial-gradient(circle at 50% 58%,#fff3cf,#ffb703 52%,#e4572e 88%);animation:swing 3.8s ease-in-out infinite alternate,lampGlow 2.2s ease-in-out infinite alternate;transform-origin:50% -38px;position:relative}
+.lamp i::before{content:"";position:absolute;left:50%;top:-40px;width:2px;height:40px;background:rgba(18,51,50,.6)}
+@keyframes lampGlow{from{box-shadow:0 0 12px 4px rgba(255,183,3,.4)}to{box-shadow:0 0 26px 10px rgba(255,183,3,.75)}}
+.wire{position:absolute;left:0;right:0;top:4.2dvh;height:2px;background:rgba(18,51,50,.4);pointer-events:none}
+/* flower arch at the destination, above the clouds */
+.gate{bottom:12dvh;width:min(94vw,540px);height:66dvh;z-index:1;pointer-events:none}
+.gate .top{position:absolute;top:0;left:0;right:0;height:36px;border-radius:999px 999px 8px 8px;background:radial-gradient(circle at 12px 16px,#ffb703 7px,#e4572e 9px,transparent 11px),linear-gradient(180deg,#1d6a63,#123332);background-size:26px 32px,100% 100%;background-repeat:repeat-x,no-repeat;animation:swayTop 5s ease-in-out infinite alternate;transform-origin:top}
+.gate .pillar{position:absolute;top:28px;bottom:0;width:17px;border-radius:8px;background:repeating-linear-gradient(180deg,#ffb703 0 14px,#e4572e 14px 28px,#fff3d6 28px 36px)}
+.gate .pillar.l{left:2%}.gate .pillar.r{right:2%}
+.names-obj{top:16dvh;width:min(92vw,600px);text-align:center;color:var(--cream);text-shadow:0 3px 22px rgba(18,51,50,.85)}
+.names-obj .verse{font-family:'Noto Serif Bengali',serif;font-size:19px;color:#ffe9b8}
+.names-obj h2{font-size:clamp(38px,11vw,62px);line-height:1.25;margin:12px 0}
+.names-obj h2 span{color:var(--gold)}
+.banner-obj{top:10dvh;width:min(84vw,400px)}
+.banner{animation:swing 5.5s ease-in-out infinite alternate;transform-origin:50% -60px;background:linear-gradient(180deg,#fffaf0,#fdf0d2);border:2px solid var(--gold);border-top:10px solid var(--pine);border-radius:0 0 22px 22px;padding:30px 24px 38px;text-align:center;box-shadow:0 16px 34px rgba(18,51,50,.3);position:relative}
+.banner::before{content:"";position:absolute;left:50%;top:-62px;width:2px;height:62px;background:rgba(18,51,50,.55)}
+.banner h3{font-size:27px;color:var(--pine);margin-bottom:8px}
+.banner p{font-size:16.5px;line-height:1.8}
+.banner .b-orn{color:var(--maroon);letter-spacing:.3em}
+.board-obj{top:12dvh;width:min(90vw,520px);text-align:center;background:rgba(18,51,50,.92);color:#ffe9b8;border:2px solid var(--gold);border-radius:24px;padding:30px 24px}
+.board-obj h2{color:#ffe9b8;font-size:clamp(27px,7.5vw,38px);margin-bottom:12px}
+#count{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+#count div{background:rgba(255,233,184,.13);border:1px solid rgba(242,184,75,.6);border-radius:14px;min-width:66px;padding:11px 6px}
+#count b{display:block;font-size:27px;font-family:'Noto Serif Bengali',serif;line-height:1.2}
+#count span{font-size:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:13px 30px;border-radius:999px;background:linear-gradient(135deg,var(--gold),#e99a12);color:#4a2c07;font-weight:700;border:1px solid #fff3d6;font-size:16px;text-decoration:none}
+.btn.teal{background:linear-gradient(135deg,var(--teal),#144e4a);color:#fff3d6}
+.closing{top:14dvh;width:min(92vw,560px);text-align:center;color:var(--deep)}
+.closing h2{font-size:clamp(34px,10vw,54px);margin:10px 0}
+.closing p{font-size:17px;line-height:1.85}
+.closing .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.small{font-size:13.5px;opacity:.8;margin-top:26px}
+/* foreground parallax: giant pines and cloud puffs rushing past */
+.fore-track{width:2400vw;z-index:8;pointer-events:none}
+.fpine{position:absolute;bottom:-2dvh;font-size:clamp(130px,30vw,230px);line-height:1;transform:translateX(-50%);filter:brightness(.42) saturate(1.2);opacity:.95}
+.fcloud{position:absolute;bottom:-4dvh;width:46vw;height:17dvh;transform:translateX(-50%);opacity:.92}
+.birds{position:fixed;top:7dvh;left:0;z-index:6;pointer-events:none;opacity:.8;animation:fly 34s linear infinite;will-change:transform}
+@keyframes fly{0%{transform:translate3d(-18vw,0,0)}50%{transform:translate3d(50vw,-3.5dvh,0)}100%{transform:translate3d(118vw,1dvh,0)}}
+.petals{position:fixed;inset:0;pointer-events:none;z-index:20;overflow:hidden}
+.petal{position:absolute;top:-24px;border-radius:80% 0 80% 0;background:linear-gradient(135deg,#ffb703,#e4572e);opacity:.65;animation:fall linear infinite;will-change:transform}
+@keyframes fall{0%{transform:translate3d(0,-30px,0) rotate(0)}50%{transform:translate3d(4vw,54dvh,0) rotate(290deg)}100%{transform:translate3d(8vw,108dvh,0) rotate(560deg)}}
+body:not(.opened) .petal,body:not(.opened) .birds{animation-play-state:paused}
+/* progress: jeep climbs the hill road 1:1 with travel */
+#progress{position:fixed;left:6vw;right:6vw;bottom:max(14px,env(safe-area-inset-bottom));height:4px;border-radius:2px;background:rgba(255,248,236,.55);z-index:30;pointer-events:none;opacity:0;transition:opacity .4s}
+body.opened #progress{opacity:1}
+#progressFill{height:100%;border-radius:2px;background:var(--maroon);transform-origin:left;transform:scaleX(0)}
+#progressDot{position:absolute;top:50%;left:0;font-size:19px;transform:translate(-50%,-50%);will-change:transform}
+.hint{position:fixed;left:50%;bottom:44px;transform:translateX(-50%);z-index:31;background:rgba(18,51,50,.8);color:#ffe9b8;border:1px solid var(--gold);border-radius:999px;padding:9px 20px;font-size:15px;pointer-events:none;opacity:0;transition:opacity .4s;white-space:nowrap}
+.hint.show{opacity:1}
+.hint .arr{display:inline-block;animation:nudge 1.5s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
+/* parting cover: pine doors under a cloud garland */
+.cover{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--cream)}
+.cover-half{position:absolute;top:0;bottom:0;width:50.5%;background:radial-gradient(circle at 50% 30%,rgba(242,184,75,.22),transparent 55%),linear-gradient(180deg,#1d6a63,#123332 62%,#0c2423);transition:transform 1.25s cubic-bezier(.76,0,.24,1);will-change:transform}
+.cover-half.left{left:0;border-right:2px solid var(--gold)}
+.cover-half.right{right:0;border-left:2px solid var(--gold)}
+.cover.opening .cover-half.left{transform:translateX(-102%)}
+.cover.opening .cover-half.right{transform:translateX(102%)}
+.cover-clouds{position:absolute;top:-3dvh;left:0;right:0;height:15dvh;background:radial-gradient(ellipse 180px 62px at 12% 62%,rgba(255,250,238,.95) 56%,transparent 72%),radial-gradient(ellipse 240px 78px at 50% 48%,rgba(255,246,226,.95) 54%,transparent 72%),radial-gradient(ellipse 180px 62px at 88% 62%,rgba(255,252,244,.95) 56%,transparent 72%);animation:seaDrift 9s ease-in-out infinite alternate;transition:opacity .4s}
+.cover.opening .cover-clouds{opacity:0}
+.cover-content{position:relative;z-index:2;padding:24px 18px;transition:opacity .45s,transform .6s}
+.cover.opening .cover-content{opacity:0;transform:translateY(-16px);pointer-events:none}
+.cover .om{color:#ffe9b8}
+.cover h1{font-size:clamp(42px,12.5vw,68px);font-weight:900;line-height:1.2;margin:12px 0}
+.cover h1 span{color:var(--gold)}
+.cover .tag{font-size:17px}
+#openBtn{margin-top:26px;min-height:56px;padding:14px 38px;border-radius:999px;border:1px solid var(--gold);background:linear-gradient(135deg,var(--gold),#e99a12);color:#4a2c07;font-weight:700;font-size:17px}
+.open-sub{margin-top:14px;font-size:14px;opacity:.92}
+.overlay{position:fixed;inset:0;z-index:60;background:rgba(18,51,50,.65);display:none;align-items:center;justify-content:center;padding:18px}
+.overlay.show{display:flex}
+.dialog{background:#fffaf0;border-radius:24px;border:2px solid var(--gold);max-width:460px;width:100%;max-height:92dvh;overflow-y:auto;padding:28px 24px;position:relative}
+.dialog h2{text-align:center;color:var(--pine);margin-bottom:6px}
+.dialog .sub{text-align:center;font-size:15px;margin-bottom:18px}
+.dialog label{font-size:15px;font-weight:700;color:var(--pine);display:block;margin:14px 0 6px}
+.dialog input,.dialog select,.dialog textarea{width:100%;min-height:52px;padding:13px;border:1px solid #d9c9a8;border-radius:12px;font:inherit;background:#fff}
+.dialog .btn{width:100%;margin-top:20px}
+.close{position:absolute;top:10px;right:10px;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:#fff;font-size:18px}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.petals,.birds{display:none}}
+</style>
+</head>
+<body>
+
+<div class="viewport" id="viewport" aria-label="বিবাহের আমন্ত্রণ — সোয়াইপ করে পাহাড়ি রাস্তা ধরে মেঘের ভেতর দিয়ে বিয়ের আসর পর্যন্ত এগিয়ে যান">
+  <div class="bg-track" id="bgTrack" aria-hidden="true">
+    <div class="sun" style="left:30vw"></div><div class="sun" style="left:520vw"></div><div class="sun" style="left:900vw"></div>
+    <div class="ridge far"></div><div class="ridge near"></div>
+    <div id="bgClouds"></div>
+  </div>
+
+  <main class="track" id="track">
+    <img class="hero-img" src="img/mist-cover.jpg" alt="ভোরে পাহাড়চূড়ায় পাশাপাশি দুজন, পায়ের নিচে মেঘের সমুদ্র, দুই পাশে পাইন গাছ" width="640" height="800" fetchpriority="high">
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="cloudsea" aria-hidden="true"></div>
+    <div class="forest" aria-hidden="true"></div>
+    <div class="road" aria-hidden="true"></div>
+    <div class="wire" aria-hidden="true"></div>
+    <div class="garland" style="left:820vw;width:960vw" aria-hidden="true"></div>
+    <div id="decor" aria-hidden="true"></div>
+
+    <section class="obj title-obj" style="left:50vw">
+      <p class="om">শ্রী শ্রী প্রজাপতয়ে নমঃ</p>
+      <p class="guest-pill" id="coverGuest"></p>
+      <h1>শুভ্র <span>ও</span> কুহেলি</h1>
+      <p>পাহাড়ের মেঘ — যেখানে মেঘ পায়ের নিচে, ভালোবাসা সবার ওপরে।</p>
+      <p class="date-line">শুভবিবাহ · ১৪ ফেব্রুয়ারি ২০২৭ · সাজেক</p>
+    </section>
+
+    <div class="obj sign" style="left:185vw" aria-hidden="true"><span class="board">⛰️ পাহাড়ের পথ<small>মেঘের ভেতর দিয়ে এগিয়ে যান →</small></span></div>
+    <div class="obj jeep" style="left:268vw" aria-hidden="true">🚙</div>
+
+    <section class="obj scene" style="left:455vw" data-r="0.185,0.215">
+      <div class="frame"><img src="img/mist-meeting.jpg" alt="মেঘে ঢাকা পাহাড়ি বাঁকে ক্যামেরা হাতে কুহেলিকে গরম চা এগিয়ে দিচ্ছে শুভ্র" width="640" height="800" loading="lazy" decoding="async"></div>
+      <p class="cap"><b>মেঘে ঢাকা বাঁকে প্রথম দেখা</b>কুহেলি মেঘের ছবি তুলতে এসে মেঘেই হারিয়ে গেল — শুভ্র এগিয়ে দিলো এক কাপ গরম চা, আর পথটা আর শেষ হলো না।</p>
+    </section>
+
+    <div class="obj sign maroon" style="left:568vw" aria-hidden="true"><span class="board"><span class="steam">💨</span>☕ মেঘ-চায়ের দোকান<small>গরম চা — মেঘ দেখতে দেখতে খান</small></span></div>
+
+    <section class="obj scene" style="left:665vw" data-r="0.315,0.345">
+      <div class="frame"><img src="img/mist-viewpoint.jpg" alt="সূর্যাস্তে ভিউপয়েন্টের রেলিং ধরে মেঘের সমুদ্রের দিকে তাকিয়ে দুজন" width="640" height="800" loading="lazy" decoding="async"></div>
+      <p class="cap"><b>মেঘের সমুদ্রের সামনে কথা</b>ভিউপয়েন্টে দাঁড়িয়ে শুভ্র বলেছিলো, “যেদিন মেঘ আমাদের পায়ের নিচে থাকবে, সেদিনই তোমাকে সারাজীবনের জন্য চাইবো।”</p>
+    </section>
+
+    <div class="obj sign teal" style="left:772vw" aria-hidden="true"><span class="board">🌲 পাইন বন<small>ভিউপয়েন্ট সামনে — মেঘ ছোঁয়া যাবে</small></span></div>
+    <div class="obj jeep" style="left:800vw" aria-hidden="true">🚙</div>
+
+    <section class="obj names-obj" style="left:862vw" data-r="0.435,0.465">
+      <p class="verse">মেঘ সরে যায়, পাহাড় থেকে যায় —<br>দুটি মনের মিলনক্ষণে রইলো নিমন্ত্রণ॥</p>
+      <h2>শুভ্র <span>ও</span> কুহেলি</h2>
+      <p>দুই পরিবারের আশীর্বাদ নিয়ে আপনাদের আমন্ত্রণ জানাচ্ছেন</p>
+    </section>
+
+    <div class="obj gate" style="left:1052vw" aria-hidden="true"><div class="top"></div><div class="pillar l"></div><div class="pillar r"></div></div>
+    <section class="obj scene" style="left:1052vw" data-r="0.555,0.585">
+      <div class="frame"><img src="img/mist-wedding.jpg" alt="মেঘের ওপরে পাহাড়চূড়ার আসরে ফুলের খিলানের নিচে মালাবদল করছে যুগল" width="640" height="800" loading="lazy" decoding="async"></div>
+      <p class="cap"><b>এবার মেঘের ওপরে মালাবদল</b>যে মেঘ দুজনকে এক বাঁকে এনেছিল, সেই মেঘের ওপরেই এবার শুভদৃষ্টি, মালাবদল আর সপ্তপদী।</p>
+    </section>
+
+    <section class="obj banner-obj" style="left:1222vw" data-ev="holud" data-r="0.66,0.69">
+      <article class="banner"><p class="b-orn">❀ ✦ ❀</p><h3>🌼 গায়ে হলুদ</h3>
+      <p>১২ ফেব্রুয়ারি ২০২৭, বিকেল ৪টা<br>কনের বাড়ি, খাগড়াছড়ি</p></article>
+    </section>
+    <section class="obj banner-obj" style="left:1342vw" data-ev="biye" data-r="0.735,0.765">
+      <article class="banner"><p class="b-orn">❀ ✦ ❀</p><h3>💍 শুভবিবাহ</h3>
+      <p>১৪ ফেব্রুয়ারি ২০২৭, সন্ধ্যা ৬টা<br>পাহাড়চূড়ার আসর, সাজেক ভ্যালি</p></article>
+    </section>
+    <section class="obj banner-obj" style="left:1462vw" data-ev="boubhat" data-r="0.81,0.84">
+      <article class="banner"><p class="b-orn">❀ ✦ ❀</p><h3>🍽️ বৌভাত</h3>
+      <p>১৬ ফেব্রুয়ারি ২০২৭, দুপুর ১টা<br>বরের বাড়ি, খাগড়াছড়ি</p></article>
+    </section>
+
+    <section class="obj board-obj" style="left:1582vw" data-r="0.885,0.915">
+      <h2>বিয়ের আর বাকি</h2>
+      <div id="count"><div><b id="cd">–</b><span>দিন</span></div><div><b id="ch">–</b><span>ঘণ্টা</span></div><div><b id="cm">–</b><span>মিনিট</span></div><div><b id="cs">–</b><span>সেকেন্ড</span></div></div>
+      <p style="margin-bottom:16px">মেঘ জমছে পাহাড়ে, দিন ঘনিয়ে আসছে — তৈরি তো?</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Sajek+Valley" target="_blank" rel="noopener">📍 Venue-র Map দেখুন</a>
+    </section>
+
+    <section class="obj closing" style="left:1708vw" data-r="0.95,0.985">
+      <p class="serif" style="color:var(--pine);font-weight:700">✦ মেঘের ওপরে দেখা হচ্ছে ✦</p>
+      <h2>শুভ্র ও কুহেলি</h2>
+      <p>১৪ ফেব্রুয়ারি ২০২৭ · সাজেক ভ্যালি<br>আপনি আসলেই মেঘের ওপরের এই দিনটা পূর্ণ হবে।</p>
+      <div class="actions">
+        <button class="btn" type="button" id="openRsvp">RSVP — আসছেন তো?</button>
+        <button class="btn teal" type="button" id="again">আবার পাহাড়ে ↺</button>
+      </div>
+      <p class="small">Signature demo invitation · তৈরি <b>Atithi</b> — প্রতিটি অতিথির জন্য আলাদা নিমন্ত্রণ</p>
+    </section>
+  </main>
+
+  <div class="fore-track" id="foreTrack" aria-hidden="true"></div>
+</div>
+
+<svg class="birds" width="150" height="46" viewBox="0 0 150 46" aria-hidden="true"><g fill="none" stroke="#123332" stroke-width="2.6" stroke-linecap="round"><path d="M6 20 Q16 8 27 19 Q38 8 48 20"/><path d="M62 34 Q70 24 79 33 Q88 24 96 34"/><path d="M104 14 Q112 5 120 13 Q128 5 136 14"/></g></svg>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<div id="progress" aria-hidden="true"><div id="progressFill"></div><div id="progressDot">🚙</div></div>
+<p class="hint" id="hint">সোয়াইপ করে পাহাড়ি রাস্তা ধরে মেঘের ভেতর দিয়ে যান <span class="arr">→</span></p>
+
+<div class="cover" id="cover">
+  <div class="cover-half left" aria-hidden="true"></div>
+  <div class="cover-half right" aria-hidden="true"></div>
+  <div class="cover-clouds" aria-hidden="true"></div>
+  <div class="cover-content">
+    <p class="om">শ্রী শ্রী প্রজাপতয়ে নমঃ</p>
+    <p class="guest-pill" id="coverGuest2"></p>
+    <h1>শুভ্র <span>ও</span> কুহেলি</h1>
+    <p class="tag">পাহাড়ের মেঘ<br>আপনাকে তাঁদের শুভবিবাহে আমন্ত্রণ জানাচ্ছেন</p>
+    <p class="date-line">১৪ ফেব্রুয়ারি ২০২৭ · সাজেক ভ্যালি</p>
+    <button id="openBtn" type="button">আমন্ত্রণ খুলুন ☁️</button>
+    <p class="open-sub">খুলে সোয়াইপ করে পাহাড়ি রাস্তা ধরে মেঘের ওপরের বিয়ের আসরে যান</p>
+  </div>
+</div>
+
+<div class="overlay" id="rsvpDialog" role="dialog" aria-modal="true" aria-label="উপস্থিতি জানান">
+  <div class="dialog">
+    <button class="close" type="button" id="closeRsvp" aria-label="বন্ধ করুন">✕</button>
+    <h2>আসছেন তো?</h2>
+    <p class="sub">জানিয়ে দিন, মেঘের ওপরে আপনার জায়গা রেখে দেবো।</p>
+    <form id="rsvp">
+      <label for="f-name">আপনার নাম</label><input id="f-name" required autocomplete="name">
+      <label for="f-come">আসবেন তো?</label>
+      <select id="f-come"><option value="আসবো">হ্যাঁ, আসবো</option><option value="আসতে পারবো না">দুঃখিত, আসতে পারবো না</option></select>
+      <label for="f-guests">কতজন আসবেন?</label><select id="f-guests"></select>
+      <label for="f-note">শুভেচ্ছা বার্তা (ঐচ্ছিক)</label><textarea id="f-note" rows="2"></textarea>
+      <button class="btn" type="submit">WhatsApp-এ RSVP পাঠান</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+var q=new URLSearchParams(location.search);
+var name=(q.get('name')||'').trim().slice(0,60);
+var events=(q.get('events')||'').split(',').filter(Boolean);
+var seats=parseInt(q.get('seats')||'0',10);
+if(name){['coverGuest','coverGuest2'].forEach(function(id){var g=document.getElementById(id);g.textContent='প্রিয় '+name+', এই নিমন্ত্রণটি শুধু আপনার জন্য।';g.classList.add('show');});
+  document.getElementById('f-name').value=name;}
+if(events.length){document.querySelectorAll('[data-ev]').forEach(function(el){if(events.indexOf(el.dataset.ev)===-1)el.style.display='none';});}
+var sel=document.getElementById('f-guests'),max=seats>0?Math.min(seats,10):6;
+for(var i=1;i<=max;i++){var o=document.createElement('option');o.value=i;o.textContent=i+' জন';sel.appendChild(o);}
+var target=new Date('2027-02-14T18:00:00+06:00').getTime();
+function tick(){var s=Math.max(0,Math.floor((target-Date.now())/1000));
+  document.getElementById('cd').textContent=Math.floor(s/86400);
+  document.getElementById('ch').textContent=Math.floor(s%86400/3600);
+  document.getElementById('cm').textContent=Math.floor(s%3600/60);
+  document.getElementById('cs').textContent=s%60;}
+tick();setInterval(tick,1000);
+/* clouds drifting through the background ridges */
+var bgClouds=document.getElementById('bgClouds'),x,d;
+for(x=40;x<=1020;x+=86){d=document.createElement('div');d.className='cloud';
+  d.style.left=x+'vw';d.style.top=(10+(x%6)*7)+'dvh';
+  d.style.width=(200+(x%4)*70)+'px';d.style.height=(52+(x%3)*18)+'px';
+  d.style.opacity=.55+((x%4)*.11);d.style.animationDuration=(9+(x%5)*2.4)+'s';
+  d.style.animationDelay=(-(x%9)*1.3)+'s';bgClouds.appendChild(d);}
+/* mid world: swaying pines, cloud wisps crossing the road, swinging lamps */
+var decor=document.getElementById('decor');
+for(x=150;x<=1750;x+=64){d=document.createElement('div');d.className='pine';d.textContent='🌲';
+  d.style.left=x+'vw';d.style.bottom=(10.5+(x%3)*1.6)+'dvh';
+  d.style.fontSize=(54+(x%4)*20)+'px';d.style.animationDelay=(-(x%7)*.7)+'s';decor.appendChild(d);}
+for(x=210;x<=1720;x+=118){d=document.createElement('div');d.className='cloud';
+  d.style.left=x+'vw';d.style.top=(34+(x%4)*11)+'dvh';d.style.zIndex=5;
+  d.style.width=(240+(x%3)*80)+'px';d.style.height=(58+(x%3)*16)+'px';
+  d.style.opacity=.5;d.style.animationDuration=(7+(x%4)*2)+'s';
+  d.style.animationDelay=(-(x%8))+'s';decor.appendChild(d);}
+for(x=840;x<=1720;x+=82){d=document.createElement('div');d.className='obj lamp';d.style.left=x+'vw';d.style.top='4.5dvh';d.innerHTML='<i></i>';d.firstChild.style.animationDelay=(-(x%7)*.5)+'s';decor.appendChild(d);}
+/* foreground giant pines + cloud puffs rushing past */
+var fore=document.getElementById('foreTrack');
+for(x=150;x<=2350;x+=250){d=document.createElement('div');
+  if(x%500<250){d.className='fpine';d.textContent='🌲';}
+  else{d.className='cloud fcloud';d.style.animationDuration='6s';}
+  d.style.left=x+'vw';fore.appendChild(d);}
+/* marigold petals */
+var petals=document.getElementById('petals');
+for(i=0;i<14;i++){d=document.createElement('div');d.className='petal';var sz=9+(i*7)%10;
+  d.style.width=sz+'px';d.style.height=sz+'px';d.style.left=((i*71)%96)+'vw';
+  d.style.animationDuration=(9+(i*13)%8)+'s';d.style.animationDelay=(-(i*1.7))+'s';petals.appendChild(d);}
+/* ===== camera: eased travel through the living world (3 parallax depths) ===== */
+var WORLD=1780,MAX=WORLD-100;
+var viewport=document.getElementById('viewport'),track=document.getElementById('track'),
+    bg=document.getElementById('bgTrack'),hint=document.getElementById('hint'),
+    fill=document.getElementById('progressFill'),dot=document.getElementById('progressDot');
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var pos=0,tgt=0,vel=0,drag=null,opened=false,overlay=false,tween=null;
+var reveals=[].slice.call(document.querySelectorAll('[data-r]')).map(function(el){
+  var r=el.dataset.r.split(',').map(Number);return{el:el,a:r[0],b:r[1]};});
+function clamp(v,a,b){return v<a?a:v>b?b:v;}
+function smooth(t){t=clamp(t,0,1);return t*t*(3-2*t);}
+var last=performance.now();
+function frame(now){
+  var dt=Math.min(50,now-last);last=now;
+  if(tween){var k=clamp((now-tween.s)/tween.d,0,1);pos=tween.f+(tween.t-tween.f)*smooth(k);tgt=pos;if(k>=1)tween=null;}
+  else if(!drag){if(vel){pos+=vel*dt;vel*=Math.pow(.94,dt/16);if(Math.abs(vel)<1e-7)vel=0;
+      if(pos<0||pos>1){pos=clamp(pos,0,1);vel=0;}tgt=pos;}
+    else pos+=(tgt-pos)*(reduced?1:1-Math.pow(.0018,dt/1000));}
+  var cam=pos*MAX;
+  track.style.transform='translate3d('+(-cam)+'vw,0,0)';
+  bg.style.transform='translate3d('+(-cam*.52)+'vw,0,0)';
+  fore.style.transform='translate3d('+(-cam*1.34)+'vw,0,0)';
+  fill.style.transform='scaleX('+clamp(pos,0,1)+')';
+  dot.style.transform='translate(calc('+(clamp(pos,0,1)*88)+'vw - 50%),-50%)';
+  for(var j=0;j<reveals.length;j++){var r=reveals[j],t=smooth((pos-r.a)/(r.b-r.a));
+    r.el.style.opacity=t;r.el.style.transform='translateX(-50%) translateY('+((1-t)*26)+'px)';}
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+viewport.addEventListener('wheel',function(e){if(!opened||overlay)return;e.preventDefault();
+  var delta=clamp((Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY)*(e.deltaMode===1?16:1),-160,160);
+  tween=null;vel=0;tgt=clamp(tgt+delta*.000075,pos-.06,pos+.06);tgt=clamp(tgt,0,1);hideHint();},{passive:false});
+viewport.addEventListener('pointerdown',function(e){if(!opened||overlay||drag)return;
+  if(e.target.closest('button,a,input,select,textarea'))return;
+  tween=null;vel=0;tgt=pos;drag={id:e.pointerId,x:e.clientX,p:pos,s:[{x:e.clientX,t:performance.now()}]};
+  viewport.setPointerCapture(e.pointerId);viewport.classList.add('dragging');});
+viewport.addEventListener('pointermove',function(e){if(!drag||e.pointerId!==drag.id)return;
+  var raw=drag.p-((e.clientX-drag.x)/innerWidth)*.072;
+  pos=raw<0?raw*.22:raw>1?1+(raw-1)*.22:raw;tgt=pos;
+  var now=performance.now();drag.s.push({x:e.clientX,t:now});
+  while(drag.s.length>2&&now-drag.s[0].t>120)drag.s.shift();hideHint();});
+function endDrag(e){if(!drag||e.pointerId!==drag.id)return;viewport.classList.remove('dragging');
+  var s=drag.s,lastS=s[s.length-1],now=performance.now();
+  if(!reduced&&now-lastS.t<70&&s.length>1){var f=s[0];
+    for(var j=s.length-1;j>=0;j--){if(lastS.t-s[j].t>95)break;f=s[j];}
+    var dt2=lastS.t-f.t;if(dt2>=16)vel=clamp(-(lastS.x-f.x)/dt2/innerWidth*.072,-.00045,.00045);}
+  drag=null;if(pos<0||pos>1)tween={f:pos,t:clamp(pos,0,1),s:performance.now(),d:650};}
+viewport.addEventListener('pointerup',endDrag);
+viewport.addEventListener('pointercancel',endDrag);
+addEventListener('keydown',function(e){if(!opened||overlay)return;
+  if(e.key==='ArrowRight'||e.key===' '){tgt=clamp(tgt+.045,0,1);hideHint();}
+  if(e.key==='ArrowLeft')tgt=clamp(tgt-.045,0,1);});
+var hintHidden=false;
+function hideHint(){if(!hintHidden&&pos>.02){hintHidden=true;hint.classList.remove('show');}}
+document.getElementById('openBtn').addEventListener('click',function(){
+  var cover=document.getElementById('cover');cover.classList.add('opening');opened=true;
+  document.body.classList.add('opened');hint.classList.add('show');
+  setTimeout(function(){cover.style.display='none';},1400);});
+document.getElementById('again').addEventListener('click',function(){
+  tween={f:pos,t:0,s:performance.now(),d:reduced?1:2200};});
+var dlg=document.getElementById('rsvpDialog');
+document.getElementById('openRsvp').addEventListener('click',function(){dlg.classList.add('show');overlay=true;});
+document.getElementById('closeRsvp').addEventListener('click',function(){dlg.classList.remove('show');overlay=false;});
+dlg.addEventListener('click',function(e){if(e.target===dlg){dlg.classList.remove('show');overlay=false;}});
+document.getElementById('rsvp').addEventListener('submit',function(e){e.preventDefault();
+  var msg='নমস্কার, আমি '+document.getElementById('f-name').value+'। শুভ্র ও কুহেলির বিয়েতে '+document.getElementById('f-come').value+'। আমরা '+sel.value+' জন আসবো।';
+  var note=document.getElementById('f-note').value.trim();if(note)msg+='\nশুভেচ্ছা: '+note;
+  window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank');});
+})();
+</script>
+</body>
+</html>
