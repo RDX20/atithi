@@ -98,6 +98,18 @@ footer a{color:var(--gold2)}
 footer p{margin-top:8px;font-size:15px}
 @media(max-width:560px){.btn.ghost{margin-left:0}}
 
+
+/* hover auto-preview on demo cards */
+.demo .top{height:300px;position:relative;overflow:hidden;padding:0;cursor:pointer}
+.demo .top .ptitle{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:34px 16px 14px;background:linear-gradient(180deg,transparent,rgba(30,8,14,.78));color:#fff;font-size:21px;text-align:center;pointer-events:none;transition:opacity .35s}
+.demo .top iframe{position:absolute;left:50%;top:0;width:400px;height:820px;border:0;transform-origin:top center;opacity:0;transition:opacity .45s;pointer-events:none;background:#fff8ec}
+.demo .top.playing iframe{opacity:1}
+.demo .top.playing .ptitle{opacity:0}
+.demo .phint{position:absolute;top:10px;right:10px;z-index:4;background:rgba(30,8,14,.72);color:#ffe9c4;border:1px solid rgba(232,207,143,.7);border-radius:999px;padding:4px 12px;font-size:12.5px;pointer-events:none;transition:opacity .3s}
+.demo .top.playing .phint{opacity:.92}
+@media(max-width:560px){.demo .top{height:330px}}
+@media (prefers-reduced-motion:reduce){.demo .top iframe{transition:none}}
+
 /* mobile perf */html,body{overflow-x:hidden;max-width:100vw}img{max-width:100%;height:auto}@media(max-width:480px){button,a{min-height:44px}}
 </style>
 </head>
@@ -171,7 +183,7 @@ footer p{margin-top:8px;font-size:15px}
   <div class="wrap">
     <h2>Demo দেখুন</h2>
     <div class="orn">✦ ✦ ✦</div>
-    <p class="sub">নিচের demo গুলোতে sample নাম ব্যবহার করা হয়েছে। আপনার বিয়েতে আপনার নাম, ছবি, তারিখ ও venue বসবে — ফোনে খুলে দেখুন, অতিথিরা ঠিক এভাবেই দেখবেন।</p>
+    <p class="sub">নিচের demo গুলোতে sample নাম ব্যবহার করা হয়েছে। আপনার বিয়েতে আপনার নাম, ছবি, তারিখ ও venue বসবে — Card-এ mouse ধরলেই preview নিজে নিজে চলবে — ফোনে scroll করলেও চলবে। পুরো demo খুলতে নিচের link-এ tap করুন।</p>
     <div class="grid">
       <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#5c1220,#8a2438)">Royal Maroon &amp; Gold</div><div class="body"><span class="badge">সবচেয়ে জনপ্রিয়</span><h3>Classic Royal</h3><p>মেরুন ও সোনালি রাজকীয় design — seal খোলা, পাপড়ি ঝরা আর music সহ।</p><a href="demos/royal-maroon.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
       <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#0d4d33,#177a52)">Emerald &amp; Gold</div><div class="body"><span class="badge">মার্জিত</span><h3>Emerald Classic</h3><p>সবুজ ও সোনালি মার্জিত design — হলুদ, বিয়ে, বৌভাতের schedule সহ।</p><a href="demos/emerald.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
@@ -179,6 +191,9 @@ footer p{margin-top:8px;font-size:15px}
       <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#6d0f2b,#a11c44)">হিন্দু বাংলা — Premium</div><div class="body"><span class="badge">Premium</span><h3>Hindu Premium</h3><p>Gallery, music ও বাংলা/English toggle সহ premium হিন্দু বিয়ের version।</p><a href="demos/hindu-premium.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
       <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#3d2b5c,#7a4a8a)">Signature Scroll</div><div class="body"><span class="badge">Signature</span><h3>Signature Story</h3><p>পাশাপাশি scroll করা আঁকা গল্পের মতো custom invitation — সবচেয়ে premium অভিজ্ঞতা।</p><a href="demos/signature-haveli.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
       <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#14532d,#c9973f)">ট্রেনের গল্প 🚂</div><div class="body"><span class="badge">Signature · Story</span><h3>Train Story — Signature</h3><p>স্টেশনে প্রথম দেখা, ছেড়ে যাওয়া ট্রেন আর বাড়ানো হাত — scroll করলেই ট্রেন এগোয়, গল্প এগোয় বিয়ের দিকে।</p><a href="demos/train-story.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
+      <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#0b2e3d,#0e5a63)">বৃষ্টি ভেজা ভালোবাসা ☂️</div><div class="body"><span class="badge">Signature · Story</span><h3>Rain Romance — Signature</h3><p>এক ছাতার নিচে প্রথম দেখা, ভেজা চায়ের কাপ, তারপর সারাজীবনের বর্ষা — বৃষ্টির শহরে ভালোবাসার গল্প।</p><a href="demos/rain-romance.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
+      <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#3f6212,#b45309)">গ্রামের বিয়ে 🌾</div><div class="body"><span class="badge">Signature · Story</span><h3>Gram-er Biye — Signature</h3><p>মেঠোপথে দেখা, পুকুরপাড়ের গল্প, উঠোনে সানাই — সোনালি শস্যক্ষেতের গ্রাম্য বিয়ের গল্প।</p><a href="demos/village-wedding.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
+      <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#123524,#b87333)">চা বাগানের গল্প 🍃</div><div class="body"><span class="badge">Signature · Story</span><h3>Cha Bagan — Signature</h3><p>কুয়াশা-ভরা চা বাগানে প্রথম দেখা, এক কাপ চা দুটো মন — সবুজ থেকে সোনালি বিয়ের যাত্রা।</p><a href="demos/tea-garden.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
     </div>
   </div>
 </section>
@@ -281,7 +296,7 @@ footer p{margin-top:8px;font-size:15px}
       <label>Package</label>
       <select id="pkg"><option>Standard — ৳990</option><option selected>Premium — ৳1,490</option><option>Signature — ৳2,990 থেকে</option><option>এখনো ঠিক করিনি, পরামর্শ চাই</option></select>
       <label>পছন্দের demo / design</label>
-      <select id="demo"><option>Royal Maroon &amp; Gold</option><option>Emerald &amp; Gold</option><option>Hindu Standard</option><option>Hindu Premium</option><option>Signature Scroll</option><option>Train Story — Signature</option><option>নিজের idea আছে</option></select>
+      <select id="demo"><option>Royal Maroon &amp; Gold</option><option>Emerald &amp; Gold</option><option>Hindu Standard</option><option>Hindu Premium</option><option>Signature Scroll</option><option>Train Story — Signature</option><option>Rain Romance — Signature</option><option>Gram-er Biye — Signature</option><option>Cha Bagan — Signature</option><option>নিজের idea আছে</option></select>
       <label>বিয়ের তারিখ</label><input id="date" type="date">
       <label>আর কিছু জানাতে চাইলে</label><textarea id="note" rows="3" placeholder="যেমন: বৌভাত আলাদা দিনে, গান নিজের পছন্দের দিতে চাই..."></textarea>
       <button class="btn" type="submit">Order message তৈরি করুন</button>
@@ -310,6 +325,96 @@ const v=id=>document.getElementById(id).value.trim();
 out.textContent=`আসসালামু আলাইকুম / নমস্কার, আমি Atithi থেকে digital wedding invitation order করতে চাই।\n\nনাম: ${v('name')}\nWhatsApp: ${v('phone')}\nPackage: ${v('pkg')}\nপছন্দের design: ${v('demo')}\nবিয়ের তারিখ: ${v('date')||'পরে জানাবো'}\nবিস্তারিত: ${v('note')||'—'}\n\nপরবর্তী ধাপ জানাবেন, ধন্যবাদ।`;
 out.style.display='block';copy.style.display='block';copy.textContent='Message copy করুন';out.scrollIntoView({behavior:'smooth'});});
 copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(out.textContent);copy.textContent='Copy হয়েছে ✓ এখন Messenger / WhatsApp-এ paste করে পাঠান';}catch(e){copy.textContent='Copy হয়নি — message টি select করে copy করুন';}});
+</script>
+
+<script>
+/* Demo hover/touch auto-preview: lazy iframe, auto-scrolls while hovered (desktop)
+   or while card is on screen (touch, one at a time). Pauses on leave/off-screen. */
+(function(){
+  var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var canHover=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var previews=[];
+  document.querySelectorAll('.demo').forEach(function(card){
+    var top=card.querySelector('.top'),link=card.querySelector('.body a');
+    if(!top||!link)return;
+    var title=top.textContent.trim();top.textContent='';
+    var fr=document.createElement('iframe');
+    fr.title=title+' preview';fr.loading='lazy';fr.tabIndex=-1;
+    fr.setAttribute('sandbox','allow-scripts allow-same-origin');
+    fr.setAttribute('aria-hidden','true');
+    var t=document.createElement('div');t.className='ptitle';t.textContent=title;
+    var hint=document.createElement('div');hint.className='phint';
+    hint.textContent=canHover?'\u25B6 mouse ধরুন, preview চলবে':'\u25B6 preview চলবে';
+    top.appendChild(fr);top.appendChild(t);top.appendChild(hint);
+    var pv={card:card,top:top,fr:fr,hint:hint,src:link.getAttribute('href'),
+            loaded:false,playing:false,dir:1,pauseUntil:0,last:0};
+    fr.addEventListener('load',function(){pv.loaded=true;fit(pv);});
+    top.addEventListener('click',function(){window.open(pv.src,'_blank','noopener');});
+    previews.push(pv);
+  });
+  function fit(pv){
+    var s=pv.top.clientWidth/400;
+    pv.fr.style.transform='translateX(-50%) scale('+s+')';
+  }
+  previews.forEach(fit);
+  addEventListener('resize',function(){previews.forEach(fit);});
+  function start(pv){
+    if(reduced)return;
+    if(!pv.loaded&&!pv.fr.src)pv.fr.src=pv.src;
+    pv.playing=true;pv.last=0;
+    pv.top.classList.add('playing');
+    pv.hint.textContent='\u25B6 চলছে…';
+    requestAnimationFrame(loop);
+  }
+  function stop(pv){
+    pv.playing=false;pv.top.classList.remove('playing');
+    pv.hint.textContent=canHover?'\u25B6 mouse ধরুন, preview চলবে':'\u25B6 preview চলবে';
+  }
+  var looping=false;
+  function loop(ts){
+    if(looping&&ts===undefined)return;
+    var any=false;
+    previews.forEach(function(pv){
+      if(!pv.playing||!pv.loaded)return;
+      any=true;
+      if(document.hidden)return;
+      var win;try{win=pv.fr.contentWindow;}catch(e){return;}
+      if(!win||!win.document)return;
+      var doc=win.document.documentElement;
+      var max=Math.max(0,doc.scrollHeight-win.innerHeight);
+      if(max<40)return;
+      if(!pv.last)pv.last=ts;
+      var dt=Math.min(50,ts-pv.last);pv.last=ts;
+      if(ts<pv.pauseUntil)return;
+      var y=win.scrollY+pv.dir*0.055*dt; /* ~55px/s in demo coords */
+      if(y>=max){y=max;pv.dir=-1;pv.pauseUntil=ts+1100;}
+      else if(y<=0&&pv.dir<0){y=0;pv.dir=1;pv.pauseUntil=ts+700;}
+      win.scrollTo(0,y);
+    });
+    if(previews.some(function(p){return p.playing;}))requestAnimationFrame(loop);
+  }
+  if(canHover){
+    previews.forEach(function(pv){
+      pv.card.addEventListener('mouseenter',function(){start(pv);});
+      pv.card.addEventListener('mouseleave',function(){stop(pv);});
+      pv.card.addEventListener('focusin',function(){start(pv);});
+      pv.card.addEventListener('focusout',function(){stop(pv);});
+    });
+  }else if('IntersectionObserver' in window&&!reduced){
+    /* touch: only the most-visible card plays, others pause — no lag pile-up */
+    var io=new IntersectionObserver(function(entries){
+      var best=null,bestRatio=0.55;
+      entries.forEach(function(e){
+        var pv=previews.filter(function(p){return p.card===e.target;})[0];
+        if(!pv)return;
+        if(e.intersectionRatio>=bestRatio){best=pv;bestRatio=e.intersectionRatio;}
+        else if(e.intersectionRatio<0.35&&pv.playing)stop(pv);
+      });
+      if(best){previews.forEach(function(p){if(p!==best&&p.playing)stop(p);});start(best);}
+    },{threshold:[0.35,0.55,0.75]});
+    previews.forEach(function(pv){io.observe(pv.card);});
+  }
+})();
 </script>
 </body>
 </html>
