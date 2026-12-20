@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>অর্ণব ও মেঘলা — ট্রেনের গল্প | Atithi Demo</title>
+<meta name="description" content="একটা ট্রেন, একটা বাড়ানো হাত, আর সেখান থেকে শুরু বিয়ের গল্প — Atithi story invitation demo">
+<style>
+:root{--maroon:#6d0f2b;--gold:#c9973f;--cream:#fff8ec;--ink:#3a2418;--green:#14532d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Noto Serif Bengali',serif;background:var(--cream);color:var(--ink);overflow-x:hidden;line-height:1.8}
+img{max-width:100%;height:auto;display:block}
+section{padding:64px 22px;max-width:640px;margin:0 auto;text-align:center}
+h1{font-size:clamp(34px,9vw,52px);color:var(--maroon);line-height:1.25}
+h2{font-size:clamp(26px,7vw,36px);color:var(--maroon);margin-bottom:14px}
+p{font-size:17px}
+.small{font-size:14px;opacity:.75}
+.btn{display:inline-block;min-height:48px;padding:12px 28px;border-radius:999px;background:var(--maroon);color:#ffe9c4;text-decoration:none;font-weight:bold;border:none;font-size:16px;cursor:pointer}
+.btn.gold{background:var(--gold);color:#fff}
+#cover{min-height:100svh;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(180deg,#f7e3b0,var(--cream))}
+#cover .for-guest{display:none;margin:14px 0;color:var(--maroon);font-size:17px}
+#cover .for-guest.show{display:block}
+#cover img{border-radius:22px;margin:22px auto;box-shadow:0 18px 40px rgba(109,15,43,.25)}
+.scroll-hint{margin-top:18px;font-size:14px;opacity:.7;animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+/* train track */
+#trackWrap{position:sticky;top:0;z-index:5;background:linear-gradient(180deg,var(--cream) 78%,transparent);padding:14px 0 26px;pointer-events:none}
+#track{position:relative;height:8px;background:repeating-linear-gradient(90deg,#8a6a3b 0 14px,transparent 14px 30px);border-top:3px solid #5b4326;border-bottom:3px solid #5b4326;max-width:640px;margin:0 auto}
+#train{position:absolute;top:-34px;left:0;font-size:34px;transform:translateX(0);will-change:transform;line-height:1}
+.scene{background:#fffdf7;border:1px solid #ecd9ae;border-radius:22px;padding:34px 24px;margin:26px auto;box-shadow:0 10px 30px rgba(58,36,24,.08)}
+.scene .icon{font-size:40px;margin-bottom:8px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.events{display:grid;gap:16px;margin-top:24px;text-align:left}
+.event{background:#fff;border:1px solid #ecd9ae;border-left:6px solid var(--gold);border-radius:16px;padding:20px}
+.event h3{color:var(--maroon);font-size:21px}
+#count{display:flex;gap:10px;justify-content:center;margin:22px 0;flex-wrap:wrap}
+#count div{background:var(--maroon);color:#ffe9c4;border-radius:14px;min-width:68px;padding:12px 8px}
+#count b{display:block;font-size:26px;line-height:1.2}
+#count span{font-size:12px}
+form{text-align:left;display:grid;gap:14px;margin-top:20px}
+label{font-size:15px;font-weight:bold;color:var(--maroon)}
+input,select,textarea{width:100%;min-height:48px;padding:12px;border:1px solid #d9bd7f;border-radius:12px;font:inherit;background:#fff}
+footer{padding:40px 22px 60px;text-align:center}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.scroll-hint{animation:none}#train{transition:none}}
+</style>
+</head>
+<body>
+
+<section id="cover">
+  <p class="small">॥ শ্রী শ্রী প্রজাপতয়ে নমঃ ॥</p>
+  <p class="for-guest" id="coverGuest"></p>
+  <h1>অর্ণব ও মেঘলা</h1>
+  <p>একটা ট্রেন, একটা বাড়ানো হাত —<br>আর সেখান থেকেই শুরু আমাদের গল্প।</p>
+  <img src="img/train-story.jpg" alt="স্টেশনে ট্রেনের দরজা থেকে হাত বাড়িয়ে দেওয়া" width="720" height="900" fetchpriority="high">
+  <p><b>শুভবিবাহ · ১৪ ফেব্রুয়ারি ২০২৭</b></p>
+  <div class="scroll-hint">নিচে scroll করুন, ট্রেন ছাড়ছে ↓</div>
+</section>
+
+<div id="trackWrap" aria-hidden="true"><div id="track"><div id="train">🚂🚃🚃</div></div></div>
+
+<section>
+  <h2>আমাদের গল্প</h2>
+  <div class="scene reveal"><div class="icon">🚉</div><h3>প্রথম দেখা, ছোট্ট স্টেশন</h3>
+  <p>বৃষ্টিভেজা এক বিকেলে একই স্টেশনে দুজনের ট্রেন লেট। এক কাপ চা, একটা ভুল প্ল্যাটফর্ম — আর অচেনা দুজন মানুষের গল্প শুরু।</p></div>
+
+  <div class="scene reveal"><div class="icon">🖐️</div><h3>ট্রেন ছেড়ে দিলো…</h3>
+  <p>হুইসেল বাজলো, ট্রেন নড়তে শুরু করলো। মেঘলা তখনো প্ল্যাটফর্মে। অর্ণব দরজা থেকে হাত বাড়িয়ে দিলো — "উঠে এসো!"</p></div>
+
+  <div class="scene reveal"><div class="icon">🤝</div><h3>হাতটা ধরলো সে</h3>
+  <p>দৌড়ে এসে সেই হাত ধরেই ট্রেনে উঠলো মেঘলা। সেদিনের সেই হাত আজও ছাড়েনি কেউ — এবার সারাজীবনের জন্য ধরতে যাচ্ছে।</p></div>
+
+  <div class="scene reveal"><div class="icon">💛</div><h3>এবার গন্তব্য: বিয়ে</h3>
+  <p>স্টেশন থেকে শুরু গল্পটা এবার পৌঁছাচ্ছে বিয়ের আসরে। এই যাত্রায় আপনিও আমাদের সহযাত্রী — আসবেন তো?</p></div>
+</section>
+
+<section>
+  <h2>অনুষ্ঠানসূচি</h2>
+  <div class="events" id="events">
+    <div class="event" data-ev="holud"><h3>🌼 গায়ে হলুদ</h3><p>১২ ফেব্রুয়ারি ২০২৭, বিকেল ৪টা<br>কনের বাড়ি, বরগুনা</p></div>
+    <div class="event" data-ev="biye"><h3>💍 শুভবিবাহ</h3><p>১৪ ফেব্রুয়ারি ২০২৭, সন্ধ্যা ৭টা<br>মেলাবাগান ব্যাংকুয়েট, বরগুনা</p></div>
+    <div class="event" data-ev="boubhat"><h3>🍽️ বৌভাত</h3><p>১৬ ফেব্রুয়ারি ২০২৭, দুপুর ১টা<br>বরর বাড়ি, বরগুনা</p></div>
+  </div>
+  <p style="margin-top:22px"><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Barguna" target="_blank" rel="noopener">📍 Venue-র Map দেখুন</a></p>
+</section>
+
+<section>
+  <h2>বিয়ের আর বাকি</h2>
+  <div id="count"><div><b id="cd">–</b><span>দিন</span></div><div><b id="ch">–</b><span>ঘণ্টা</span></div><div><b id="cm">–</b><span>মিনিট</span></div><div><b id="cs">–</b><span>সেকেন্ড</span></div></div>
+  <p class="small">ট্রেন ঠিক সময়েই ছাড়বে — দেরি করবেন না কিন্তু!</p>
+</section>
+
+<section>
+  <h2>RSVP</h2>
+  <p>আপনি আসছেন কিনা জানিয়ে দিন, আমরা আসন রেখে দেবো।</p>
+  <form id="rsvp">
+    <div><label for="f-name">আপনার নাম</label><input id="f-name" required autocomplete="name"></div>
+    <div><label for="f-come">আসবেন তো?</label><select id="f-come"><option value="আসবো ইনশাআল্লাহ">হ্যাঁ, আসবো</option><option value="আসতে পারবো না">দুঃখিত, আসতে পারবো না</option></select></div>
+    <div><label for="f-guests">কতজন আসবেন?</label><select id="f-guests"></select></div>
+    <div><label for="f-note">শুভেচ্ছা বার্তা (ঐচ্ছিক)</label><textarea id="f-note" rows="2"></textarea></div>
+    <button class="btn" type="submit">WhatsApp-এ RSVP পাঠান</button>
+  </form>
+</section>
+
+<footer>
+  <p>অর্ণব ও মেঘলা · ১৪ ফেব্রুয়ারি ২০২৭</p>
+  <p class="small">Demo invitation · তৈরি <b>Atithi</b> — প্রতিটি অতিথির জন্য আলাদা নিমন্ত্রণ</p>
+</footer>
+
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var name=q.get('name'),events=(q.get('events')||'').split(',').filter(Boolean),seats=parseInt(q.get('seats')||'0',10);
+  if(name){var g=document.getElementById('coverGuest');g.innerHTML='প্রিয় <b></b>, এই নিমন্ত্রণটি শুধু আপনার জন্য।';g.querySelector('b').textContent=name;g.classList.add('show');document.getElementById('f-name').value=name;}
+  if(events.length){document.querySelectorAll('.event').forEach(function(el){if(events.indexOf(el.dataset.ev)===-1)el.style.display='none';});}
+  var sel=document.getElementById('f-guests'),max=seats>0?Math.min(seats,10):6;
+  for(var i=1;i<=max;i++){var o=document.createElement('option');o.value=i;o.textContent=i+' জন';sel.appendChild(o);}
+  // countdown
+  var target=new Date('2027-02-14T19:00:00+06:00').getTime();
+  function tick(){var d=Math.max(0,target-Date.now());var s=Math.floor(d/1000);
+    document.getElementById('cd').textContent=Math.floor(s/86400);
+    document.getElementById('ch').textContent=Math.floor(s%86400/3600);
+    document.getElementById('cm').textContent=Math.floor(s%3600/60);
+    document.getElementById('cs').textContent=s%60;}
+  tick();setInterval(tick,1000);
+  // reveal
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  // train follows scroll
+  var train=document.getElementById('train'),track=document.getElementById('track'),reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,ticking=false;
+  function move(){ticking=false;if(reduced)return;var h=document.documentElement;var p=h.scrollTop/Math.max(1,h.scrollHeight-innerHeight);var w=track.clientWidth-train.offsetWidth;train.style.transform='translateX('+(p*w)+'px)';}
+  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(move);}},{passive:true});move();
+  // rsvp -> whatsapp
+  document.getElementById('rsvp').addEventListener('submit',function(e){e.preventDefault();
+    var msg='নমস্কার, আমি '+document.getElementById('f-name').value+'। অর্ণব ও মেঘলার বিয়েতে '+document.getElementById('f-come').value+'। আমরা '+sel.value+' জন আসবো।';
+    var note=document.getElementById('f-note').value.trim();if(note)msg+='\nশুভেচ্ছা: '+note;
+    window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank');});
+})();
+</script>
+</body>
+</html>
