@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="bn"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>শিশির ও শাপলা — শাপলা বিলের ভোর · Signature | Atithi</title>
+<meta name="description" content="জীবন্ত শাপলা বিলের ভোর — কুয়াশা, গোলাপি শাপলা, ছোট্ট নৌকা আর বকের ঝাঁকের ভেতর দিয়ে সোয়াইপ করে এগিয়ে যান শিশির ও শাপলার বিল-পাড়ের বিয়ের আমন্ত্রণে, Atithi Signature">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Noto+Serif+Bengali:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#12352e;--teal:#17604f;--leaf:#2e7d4f;--pink:#f472b6;--rose:#be185d;--glow:#fde68a;--amber:#f59e0b;--cream:#fffaf0;--ink:#24352e}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}body{font-family:'Hind Siliguri',system-ui,sans-serif;background:var(--deep);color:var(--ink);overflow:hidden}
+h1,h2,h3,.serif{font-family:'Noto Serif Bengali',Georgia,serif}button{font:inherit;cursor:pointer}[hidden]{display:none!important}
+.stage{position:fixed;inset:0;overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.stage.drag{cursor:grabbing}
+.layer{position:absolute;top:0;left:0;height:100dvh;will-change:transform;backface-visibility:hidden}
+.far{width:1020vw;background:linear-gradient(180deg,#7dd3fc 0%,#fbcfe8 30%,#fde68a 52%,#f9a8d4 60%,#17604f 68%,#12352e 100%)}
+.sun{position:absolute;width:16dvh;height:16dvh;border-radius:50%;background:radial-gradient(circle at 50% 45%,#fffbeb,#fde68a 55%,#fb923c);box-shadow:0 0 60px 28px rgba(251,191,36,.45),0 0 150px 80px rgba(249,168,212,.2);animation:sunPulse 7s ease-in-out infinite alternate}
+@keyframes sunPulse{from{transform:scale(1);opacity:.94}to{transform:scale(1.05);opacity:1}}
+.mistBand{position:absolute;left:0;right:0;height:15dvh;opacity:.85;background:radial-gradient(ellipse 420px 70px at 220px 55%,rgba(255,255,255,.9) 55%,transparent 76%),radial-gradient(ellipse 520px 84px at 680px 45%,rgba(255,241,246,.85) 55%,transparent 76%);background-size:1080px 100%;background-repeat:repeat-x;animation:mistDrift 18s ease-in-out infinite alternate}
+.mistBand.a{top:34dvh}.mistBand.b{top:52dvh;opacity:.65;animation-duration:24s}
+@keyframes mistDrift{from{transform:translate3d(-3vw,0,0)}to{transform:translate3d(3vw,0,0)}}
+.shore{position:absolute;left:0;right:0;bottom:25dvh;height:17dvh;opacity:.9;background:radial-gradient(ellipse 440px 130px at 260px 100%,#14532d 62%,transparent 78%),radial-gradient(ellipse 540px 150px at 720px 100%,#0f3d2e 60%,transparent 78%);background-size:1020px 100%;background-repeat:repeat-x}
+.waterFar{position:absolute;left:0;right:0;bottom:0;height:27dvh;background:linear-gradient(180deg,rgba(249,168,212,.5),rgba(23,96,79,.75) 34%,#12352e 96%)}
+.waterFar::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 90px 7px at 80px 24%,rgba(253,230,138,.85) 45%,transparent 70%),radial-gradient(ellipse 120px 8px at 260px 52%,rgba(244,114,182,.6) 45%,transparent 70%),radial-gradient(ellipse 70px 6px at 180px 78%,rgba(186,230,253,.55) 45%,transparent 70%);background-size:360px 100%;background-repeat:repeat-x;animation:shimmer 7s linear infinite;will-change:transform}
+@keyframes shimmer{from{transform:translate3d(0,0,0)}to{transform:translate3d(360px,0,0)}}
+.farBoat{position:absolute;bottom:24dvh;width:170px;height:44px;opacity:.92;animation:bob 5.5s ease-in-out infinite alternate;transform-origin:50% 90%}
+.farBoat i{position:absolute;left:0;right:0;bottom:8px;height:22px;background:linear-gradient(180deg,#92400e,#451a03);clip-path:polygon(0 0,100% 0,86% 100%,14% 100%)}
+.farBoat i::before{content:"";position:absolute;left:42%;bottom:22px;width:26px;height:26px;border-radius:50% 50% 40% 40%;background:#f9a8d4;box-shadow:-30px 6px 0 -6px #f472b6,30px 6px 0 -6px #fbcfe8}
+@keyframes bob{from{transform:rotate(-1.2deg) translateY(0)}to{transform:rotate(1.2deg) translateY(-5px)}}
+.egret{position:absolute;width:34px;height:13px;opacity:.95;animation:egretBob ease-in-out infinite alternate}
+.egret::before,.egret::after{content:"";position:absolute;top:0;width:18px;height:11px;border-top:3px solid #fff;border-radius:50%}
+.egret::before{left:0;transform:rotate(18deg)}.egret::after{right:0;transform:rotate(-18deg)}
+@keyframes egretBob{from{transform:translate3d(0,0,0) rotate(-3deg)}to{transform:translate3d(3vw,-2.4dvh,0) rotate(3deg)}}
+.mid{width:1800vw}
+.bilWater{position:absolute;left:0;right:0;bottom:0;height:16dvh;pointer-events:none;overflow:hidden;border-top:4px solid rgba(249,168,212,.65);background:radial-gradient(ellipse 54px 16px at 60px 34%,#2e7d4f 58%,transparent 72%),radial-gradient(ellipse 40px 13px at 170px 66%,#1f6b43 58%,transparent 72%),radial-gradient(circle at 118px 40%,#f9a8d4 7px,#ec4899 11px,transparent 14px),linear-gradient(180deg,#1c6b52,#12352e);background-size:230px 100%,230px 100%,230px 100%,100% 100%;background-repeat:repeat-x,repeat-x,repeat-x,no-repeat}
+.bilWater::before{content:"";position:absolute;top:0;bottom:0;left:-240px;width:calc(100% + 480px);background:radial-gradient(ellipse 44px 8px at 70px 26%,rgba(253,230,138,.75) 45%,transparent 68%),radial-gradient(ellipse 34px 7px at 180px 60%,rgba(244,114,182,.6) 45%,transparent 68%),radial-gradient(ellipse 48px 9px at 110px 86%,rgba(186,230,253,.45) 45%,transparent 68%);background-size:240px 100%;background-repeat:repeat-x;animation:shimmer 10s linear infinite;will-change:transform}
+.obj{position:absolute;z-index:3;transform:translateX(-50%)}[data-r]{opacity:0}
+.hero{position:absolute;left:0;top:0;width:135vw;height:100dvh;object-fit:cover;object-position:center 30%;-webkit-mask-image:linear-gradient(90deg,#000 78%,transparent 99%);mask-image:linear-gradient(90deg,#000 78%,transparent 99%)}
+.heroShade{position:absolute;left:0;top:0;width:135vw;height:100dvh;background:linear-gradient(180deg,rgba(18,53,46,.5),rgba(18,53,46,.04) 40%,transparent 56%,rgba(18,53,46,.6));-webkit-mask-image:linear-gradient(90deg,#000 78%,transparent 99%);mask-image:linear-gradient(90deg,#000 78%,transparent 99%)}
+.title{top:11dvh;width:min(92vw,560px);text-align:center;color:var(--cream);text-shadow:0 3px 22px rgba(0,0,0,.9)}
+.om{color:var(--glow);font-size:15px}.title h1{font-size:clamp(42px,12.5vw,70px);font-weight:900;line-height:1.2;margin:10px 0}
+.title h1 span,.names h2 span{color:var(--glow)}.title p{font-size:18px}
+.dateLine{font-family:'Noto Serif Bengali',serif;color:var(--glow);font-weight:700;font-size:20px;margin-top:14px}
+.guest{display:none;margin:14px auto 0;width:fit-content;max-width:92%;color:var(--glow);border:1px solid var(--amber);border-radius:999px;padding:7px 18px;background:rgba(18,53,46,.85);text-shadow:none}
+.guest.show{display:block}
+.scene{top:5.5dvh;width:min(82vw,430px);text-align:center}
+.scene .frame{border-radius:22px;overflow:hidden;border:5px solid #fffaf0;outline:2px solid var(--pink);height:56dvh;background:var(--teal)}
+.scene img{width:100%;height:100%;object-fit:cover;animation:slowZoom 18s ease-in-out infinite alternate;will-change:transform}
+@keyframes slowZoom{from{transform:scale(1.02)}to{transform:scale(1.12) translateY(-2.5%)}}
+.scene .cap{margin:12px auto 0;width:fit-content;max-width:94%;background:rgba(255,250,240,.97);border:1px solid var(--pink);border-radius:16px;padding:9px 18px;font-size:15.5px;line-height:1.55}
+.scene .cap b{font-family:'Noto Serif Bengali',serif;color:var(--rose);font-size:19px;display:block}
+.sign{top:16dvh;text-align:center;z-index:4;pointer-events:none}
+.sign .board{display:inline-block;background:linear-gradient(180deg,#17604f,#12352e);color:#fff6df;border:3px solid var(--pink);border-radius:12px;padding:12px 22px;font-family:'Noto Serif Bengali',serif;font-size:21px;font-weight:700;animation:swing 4.6s ease-in-out infinite alternate;transform-origin:50% -48px;position:relative;box-shadow:0 10px 22px rgba(0,0,0,.5)}
+.sign .board::before{content:"";position:absolute;left:50%;top:-50px;width:2px;height:50px;background:rgba(253,230,138,.65)}
+.sign .board small{display:block;font-family:'Hind Siliguri',sans-serif;font-size:13px;font-weight:400}
+.sign.rose .board{background:linear-gradient(180deg,#be185d,#831843)}
+@keyframes swing{from{transform:rotate(-2.4deg)}to{transform:rotate(2.4deg)}}
+.lantern{width:19px;height:24px;z-index:2;pointer-events:none}
+.lantern i{display:block;width:100%;height:100%;border-radius:46%;border:2px solid #9a3412;background:radial-gradient(circle at 50% 52%,#fffbe8,#fbbf24 55%,#d97706);animation:swing 3.9s ease-in-out infinite alternate,lampFlicker 1.7s ease-in-out infinite alternate;transform-origin:50% -36px;position:relative}
+.lantern i::before{content:"";position:absolute;left:50%;top:-38px;width:1.5px;height:36px;background:rgba(253,230,138,.6)}
+@keyframes lampFlicker{from{box-shadow:0 0 7px 2px rgba(251,191,36,.4);opacity:.82}to{box-shadow:0 0 26px 10px rgba(251,191,36,.95);opacity:1}}
+.wire{position:absolute;left:0;right:0;top:4.4dvh;height:2px;background:rgba(253,230,138,.35);pointer-events:none}
+.wire.b{top:9.8dvh;opacity:.6}
+.reed{bottom:12dvh;z-index:2;pointer-events:none;width:10px;border-radius:8px;background:repeating-linear-gradient(180deg,#4ade80 0 46px,#2e7d4f 46px 92px);animation:reedSway 5s ease-in-out infinite alternate;transform-origin:bottom}
+.reed::before{content:"";position:absolute;left:50%;top:-26px;width:15px;height:30px;transform:translateX(-50%);border-radius:50% 50% 46% 46%;background:radial-gradient(circle at 50% 35%,#fbcfe8,#ec4899 70%)}
+@keyframes reedSway{from{transform:translateX(-50%) rotate(-2deg)}to{transform:translateX(-50%) rotate(2deg)}}
+.lily{bottom:10.5dvh;z-index:4;pointer-events:none;width:58px;height:26px;animation:bob 4.6s ease-in-out infinite alternate}
+.lily i{display:block;width:100%;height:100%;border-radius:50%;background:radial-gradient(ellipse at 50% 45%,#4ade80,#166534 72%);position:relative}
+.lily i::before{content:"";position:absolute;left:50%;top:-17px;width:26px;height:26px;transform:translateX(-50%);border-radius:50% 50% 44% 44%;background:radial-gradient(circle at 50% 38%,#fff1f2,#f472b6 62%,#be185d)}
+.boat{bottom:11.5dvh;z-index:2;pointer-events:none;width:132px;height:56px;animation:bob 5.2s ease-in-out infinite alternate;transform-origin:50% 90%}
+.boat i{display:block;position:absolute;left:0;right:0;bottom:0;height:30px;background:linear-gradient(180deg,#a16207,#451a03);clip-path:polygon(0 0,100% 0,84% 100%,16% 100%)}
+.boat i::before{content:"";position:absolute;left:16%;right:16%;bottom:30px;height:20px;border-radius:50% 50% 0 0;background:radial-gradient(circle at 30% 60%,#f9a8d4 7px,transparent 10px),radial-gradient(circle at 62% 45%,#f472b6 8px,transparent 11px),linear-gradient(180deg,#166534,#14532d)}
+.basket{bottom:11dvh;z-index:4;pointer-events:none;width:54px;height:42px;border-radius:6px 6px 14px 14px;background:repeating-linear-gradient(0deg,#b45309 0 9px,#78350f 9px 12px);border:2px solid #451a03;animation:bob 5s ease-in-out infinite alternate}
+.basket::before{content:"";position:absolute;left:4px;right:4px;top:-18px;height:22px;border-radius:50%;background:radial-gradient(circle at 26% 60%,#f9a8d4 8px,transparent 11px),radial-gradient(circle at 56% 40%,#f472b6 9px,transparent 12px),radial-gradient(circle at 82% 62%,#fbcfe8 7px,transparent 10px)}
+.gate{bottom:12dvh;width:min(94vw,540px);height:68dvh;z-index:1;pointer-events:none}
+.gate .top{position:absolute;top:0;left:0;right:0;height:40px;border-radius:999px 999px 8px 8px;background:radial-gradient(circle at 14px 18px,#fff1f2 5px,#f472b6 9px,#be185d 11px,transparent 13px),linear-gradient(90deg,#166534,#f59e0b 45%,#be185d 82%);background-size:30px 36px,100% 100%;background-repeat:repeat-x,no-repeat;animation:mistDrift 5s ease-in-out infinite alternate}
+.gate .post2{position:absolute;top:32px;bottom:0;width:17px;border-radius:8px;background:repeating-linear-gradient(180deg,#a3b18a 0 26px,#588157 26px 34px,#344e41 34px 42px)}
+.gate .post2.l{left:2%}.gate .post2.r{right:2%}
+.names{top:16dvh;width:min(92vw,600px);text-align:center;color:var(--cream);text-shadow:0 2px 20px rgba(0,0,0,.92)}
+.names .verse{font-family:'Noto Serif Bengali',serif;font-size:19px;color:var(--glow);font-weight:700;line-height:1.7}
+.names h2{font-size:clamp(36px,10.5vw,60px);line-height:1.25;margin:12px 0}
+.bannerWrap{top:10dvh;width:min(84vw,400px)}
+.banner{animation:swing 5.6s ease-in-out infinite alternate;transform-origin:50% -62px;background:linear-gradient(180deg,#fffaf0,#fdf2f8);border:2px solid var(--pink);border-top:10px solid var(--rose);border-radius:0 0 22px 22px;padding:30px 24px 38px;text-align:center;box-shadow:0 16px 34px rgba(0,0,0,.45);position:relative}
+.banner::before{content:"";position:absolute;left:50%;top:-64px;width:2px;height:64px;background:rgba(253,230,138,.65)}
+.banner h3{font-size:27px;color:var(--rose);margin-bottom:8px}.banner p{font-size:16.5px;line-height:1.8}.banner .orn{color:#b45309;letter-spacing:.3em}
+.countBoard{top:12dvh;width:min(90vw,520px);text-align:center;background:rgba(18,53,46,.95);color:var(--glow);border:2px solid var(--pink);border-radius:24px;padding:30px 24px}
+.countBoard h2{color:var(--cream);font-size:clamp(27px,7.5vw,38px);margin-bottom:12px}
+#count{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+#count div{background:rgba(249,168,212,.14);border:1px solid rgba(244,114,182,.65);border-radius:14px;min-width:66px;padding:11px 6px}
+#count b{display:block;font-size:27px;font-family:'Noto Serif Bengali',serif;line-height:1.2}#count span{font-size:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:13px 30px;border-radius:999px;background:linear-gradient(135deg,var(--glow),var(--amber));color:#451a03;font-weight:700;border:1px solid #fff7ed;font-size:16px;text-decoration:none}
+.btn.green{background:linear-gradient(135deg,#be185d,#831843);color:var(--cream)}
+.closing{top:14dvh;width:min(92vw,560px);text-align:center;color:var(--cream);text-shadow:0 2px 18px rgba(0,0,0,.9)}
+.closing h2{font-size:clamp(32px,9.5vw,52px);margin:10px 0}.closing p{font-size:17px;line-height:1.85}
+.closing .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.small{font-size:13.5px;opacity:.94;margin-top:26px}
+.near{width:2450vw;z-index:8;pointer-events:none}
+.nearReed{position:absolute;bottom:-4dvh;width:34px;height:104dvh;transform:translateX(-50%);opacity:.97;border-radius:18px;background:repeating-linear-gradient(180deg,#14532d 0 110px,#166534 110px 220px)}
+.nearReed::before{content:"";position:absolute;left:50%;top:14dvh;width:64px;height:80px;transform:translateX(-50%);border-radius:50% 50% 44% 44%;background:radial-gradient(circle at 50% 35%,#fbcfe8,#db2777 72%)}
+.nearPad{position:absolute;bottom:-6dvh;width:290px;height:170px;transform:translateX(-50%);opacity:.97;border-radius:50%;background:radial-gradient(ellipse at 50% 42%,#2e7d4f,#0f3d2e 74%)}
+.nearPad::before{content:"";position:absolute;left:50%;top:-42px;width:92px;height:92px;transform:translateX(-50%);border-radius:50% 50% 44% 44%;background:radial-gradient(circle at 50% 36%,#fff1f2,#f472b6 60%,#9d174d)}
+.nearLamp{position:absolute;top:0;width:30px;height:38px;transform:translateX(-50%);border-radius:46%;border:3px solid #451a03;background:radial-gradient(circle at 50% 52%,#fffbe8,#fbbf24 55%,#92400e);animation:swing 4.4s ease-in-out infinite alternate,lampFlicker 1.9s ease-in-out infinite alternate;transform-origin:50% -70px}
+.nearLamp::before{content:"";position:absolute;left:50%;top:-72px;width:2.5px;height:70px;background:rgba(253,230,138,.65)}
+.glowLayer{position:fixed;inset:0;pointer-events:none;z-index:6;overflow:hidden}
+.mote{position:absolute;border-radius:50%;background:#fde68a;animation:moteRise linear infinite;will-change:transform,opacity}
+@keyframes moteRise{0%{transform:translate3d(0,4dvh,0);opacity:0;box-shadow:0 0 4px 1px rgba(253,230,138,.3)}30%{opacity:1;box-shadow:0 0 14px 5px rgba(253,230,138,.9)}100%{transform:translate3d(5vw,-74dvh,0);opacity:0}}
+.petals{position:fixed;inset:0;pointer-events:none;z-index:20;overflow:hidden}
+.petal{position:absolute;top:-24px;border-radius:90% 0 90% 0;background:linear-gradient(135deg,#fbcfe8,#ec4899);opacity:.92;animation:petalFall linear infinite;will-change:transform}
+@keyframes petalFall{0%{transform:translate3d(0,-30px,0) rotate(0)}50%{transform:translate3d(4vw,54dvh,0) rotate(290deg)}100%{transform:translate3d(8vw,108dvh,0) rotate(560deg)}}
+body:not(.opened) .petal,body:not(.opened) .mote{animation-play-state:paused}
+#progress{position:fixed;left:6vw;right:6vw;bottom:max(14px,env(safe-area-inset-bottom));height:4px;border-radius:2px;background:rgba(255,250,240,.45);z-index:30;pointer-events:none;opacity:0;transition:opacity .4s}
+body.opened #progress{opacity:1}
+#progressFill{height:100%;border-radius:2px;background:var(--pink);transform-origin:left;transform:scaleX(0)}
+#progressDot{position:absolute;top:50%;left:0;font-size:20px;transform:translate(-50%,-50%);will-change:transform}
+.hint{position:fixed;left:50%;bottom:44px;transform:translateX(-50%);z-index:31;background:rgba(18,53,46,.94);color:var(--glow);border:1px solid var(--pink);border-radius:999px;padding:9px 20px;font-size:15px;pointer-events:none;opacity:0;transition:opacity .4s;white-space:nowrap}
+.hint.show{opacity:1}.hint .arr{display:inline-block;animation:nudge 1.5s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
+.cover{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--cream)}
+.coverHalf{position:absolute;top:0;bottom:0;width:50.5%;background:radial-gradient(circle at 26% 22%,#fdf2f8 16px,#f472b6 21px,#831843 25px,transparent 29px),radial-gradient(circle at 72% 52%,#fdf2f8 16px,#f472b6 21px,#831843 25px,transparent 29px),radial-gradient(circle at 30% 82%,#fdf2f8 14px,#f472b6 19px,#831843 23px,transparent 27px),repeating-linear-gradient(90deg,#12352e 0 18px,#17604f 18px 34px,#0f3d2e 34px 56px);transition:transform 1.25s cubic-bezier(.76,0,.24,1);will-change:transform}
+.coverHalf.left{left:0;border-right:3px solid var(--pink)}.coverHalf.right{right:0;border-left:3px solid var(--pink)}
+.cover.opening .coverHalf.left{transform:translateX(-102%)}.cover.opening .coverHalf.right{transform:translateX(102%)}
+.valance{position:absolute;top:0;left:0;right:0;height:48px;background:radial-gradient(circle at 16px 34px,#fbcfe8 3px,transparent 8px),linear-gradient(180deg,#831843,#be185d);background-size:54px 100%,100% 100%;background-repeat:repeat-x;border-bottom:3px solid var(--pink);transition:opacity .4s}
+.cover.opening .valance{opacity:0}
+.coverContent{position:relative;z-index:2;padding:24px 18px;transition:opacity .45s,transform .6s;text-shadow:0 3px 22px rgba(0,0,0,.92)}
+.cover.opening .coverContent{opacity:0;transform:translateY(-16px);pointer-events:none}
+.cover h1{font-size:clamp(40px,12vw,66px);font-weight:900;line-height:1.2;margin:12px 0}.cover h1 span{color:var(--glow)}
+.cover .tag{font-size:17px;line-height:1.7}
+#openBtn{margin-top:26px;min-height:56px;padding:14px 38px;border-radius:999px;border:1px solid var(--glow);background:linear-gradient(135deg,var(--glow),var(--amber));color:#451a03;font-weight:700;font-size:17px}
+.openSub{margin-top:14px;font-size:14px}
+.overlay{position:fixed;inset:0;z-index:60;background:rgba(18,53,46,.78);display:none;align-items:center;justify-content:center;padding:18px}
+.overlay.show{display:flex}
+.dialog{background:#fffaf0;border-radius:24px;border:2px solid var(--pink);max-width:460px;width:100%;max-height:92dvh;overflow-y:auto;padding:28px 24px;position:relative}
+.dialog h2{text-align:center;color:var(--rose);margin-bottom:6px}.dialog .sub{text-align:center;font-size:15px;margin-bottom:18px}
+.dialog label{font-size:15px;font-weight:700;color:var(--rose);display:block;margin:14px 0 6px}
+.dialog input,.dialog select,.dialog textarea{width:100%;min-height:52px;padding:13px;border:1px solid #f5c6da;border-radius:12px;font:inherit;background:#fff}
+.dialog .btn{width:100%;margin-top:20px}
+.close{position:absolute;top:10px;right:10px;width:48px;height:48px;border-radius:50%;border:1px solid var(--pink);background:#fff;font-size:18px}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.petals,.glowLayer{display:none}}
+</style></head><body>
+<div class="stage" id="stage" aria-label="বিবাহের আমন্ত্রণ — সোয়াইপ করে কুয়াশা-ভেজা শাপলা বিল, ছোট্ট নৌকা আর গোলাপি ফুলের সারি পেরিয়ে বিল-পাড়ের বিয়ের আসর পর্যন্ত এগিয়ে যান">
+ <div class="layer far" id="far" aria-hidden="true">
+  <div class="sun" style="left:150vw;top:36dvh"></div><div class="sun" style="left:660vw;top:42dvh;width:19dvh;height:19dvh"></div>
+  <div class="shore"></div><div class="mistBand a"></div><div class="mistBand b"></div><div class="waterFar"></div>
+  <div id="farBoats"></div><div id="egrets"></div>
+ </div>
+ <main class="layer mid" id="mid">
+  <img class="hero" src="img/shapla-cover.jpg" alt="ভোরের শাপলা বিলে গোলাপি ফুলের মাঝে ছোট্ট কাঠের নৌকায় বসে দুজন, মেয়েটির হাতে শাপলার তোড়া, চারপাশে কুয়াশা, বক আর দূরের গ্রামের পাড়" width="640" height="800" fetchpriority="high">
+  <div class="heroShade" aria-hidden="true"></div><div class="bilWater" aria-hidden="true"></div>
+  <div class="wire" aria-hidden="true"></div><div class="wire b" aria-hidden="true"></div><div id="decor" aria-hidden="true"></div>
+  <section class="obj title" style="left:50vw">
+   <p class="om">শ্রী শ্রী প্রজাপতয়ে নমঃ</p><p class="guest" id="guestA"></p>
+   <h1>শিশির <span>ও</span> শাপলা</h1>
+   <p>শাপলা বিলের ভোর — যেখানে কুয়াশা সরলেই গোলাপি ফুলের সাগরে দুটি মনের ঠিকানা খুঁজে পাওয়া যায়।</p>
+   <p class="dateLine">শুভবিবাহ · ২০ ফেব্রুয়ারি ২০২৭ · শাপলা বিলের পাড়, সাতলা, বরিশাল</p>
+  </section>
+  <div class="obj sign" style="left:185vw" aria-hidden="true"><span class="board">🪷 শাপলা বিল<small>নৌকা ভাসিয়ে ফুলের সারি ধরে এগিয়ে যান →</small></span></div>
+  <section class="obj scene" style="left:425vw" data-r="0.185,0.218">
+   <div class="frame"><img src="img/shapla-meeting.jpg" alt="কুয়াশা-ভেজা বিলে শাপলার ডাঁটায় আটকে যাওয়া নৌকা থেকে ছেলেটির দিকে একটি লম্বা শাপলা ফুল বাড়িয়ে দিচ্ছে হাসিমুখের মেয়েটি, পাশে ফুলের ঝুড়ি আর বক" width="640" height="800" loading="lazy" decoding="async"></div>
+   <p class="cap"><b>আটকে যাওয়া নৌকা, বাড়িয়ে দেওয়া ফুল</b>ভোরের কুয়াশায় ছবি তুলতে বিলে নেমেছিল শিশির — মাঝবিলে শাপলার ডাঁটায় নৌকা আটকে যেতেই পাশের ছোট্ট নৌকা থেকে হেসে একটি লম্বা শাপলা ফুল বাড়িয়ে দিলো শাপলা, বললো — “বিলে আটকে গেলে জোর করতে নেই, ফুল ধরে ধীরে ধীরে পথ বের করতে হয়।” সেই ফুল ধরে সেদিন নৌকাটা ছাড়লো, আর মনটা আটকে গেল চিরদিনের জন্য।</p>
+  </section>
+  <div class="obj sign rose" style="left:545vw" aria-hidden="true"><span class="board">🌸 ফুলের ঝুড়ি<small>শাপলার গন্ধ ধরে এগিয়ে যান</small></span></div>
+  <section class="obj scene" style="left:655vw" data-r="0.32,0.353">
+   <div class="frame"><img src="img/shapla-promise.jpg" alt="সূর্যোদয়ের বিলে নৌকায় পাশাপাশি বসে দুজনে মিলে জলে ভাসিয়ে দিচ্ছে মাটির প্রদীপ আর শাপলা ফুলের মালা, চারপাশে গোলাপি ফুল আর সোনালি কুয়াশা" width="640" height="800" loading="lazy" decoding="async"></div>
+   <p class="cap"><b>জলে ভাসানো প্রদীপ, একটা কথা</b>এক বছর পর এক ভোরে একই নৌকায় বসে দুজনে মিলে জলে ভাসিয়ে দিলো একটি মাটির প্রদীপ আর শাপলার মালা। শিশির বললো — “বিলের ফুল প্রতি ভোরে ফোটে, আর আমি প্রতি ভোরে তোমার কাছেই ফিরতে চাই।” শাপলা হেসে প্রদীপটা ঠেলে দিলো জলের দিকে, আর ঢেউয়ে দুলতে থাকা সেই আলোই হয়ে গেল তাদের প্রতিশ্রুতির সাক্ষী।</p>
+  </section>
+  <div class="obj sign" style="left:775vw" aria-hidden="true"><span class="board">🛶 বিল-পাড়ের আসর<small>আজ বিলের পাড়েই শুভবিবাহ</small></span></div>
+  <section class="obj names" style="left:865vw" data-r="0.44,0.474">
+   <p class="verse">ভোরের কুয়াশায়, শাপলার গোলাপি আলোয় —<br>দুটি মনের মিলনক্ষণে নিমন্ত্রণ রইলো সবার॥</p>
+   <h2>শিশির <span>ও</span> শাপলা</h2><p>দুই পরিবারের আশীর্বাদ নিয়ে আপনাদের আমন্ত্রণ জানাচ্ছেন</p>
+  </section>
+  <div class="obj gate" style="left:1055vw" aria-hidden="true"><div class="top"></div><div class="post2 l"></div><div class="post2 r"></div></div>
+  <section class="obj scene" style="left:1055vw" data-r="0.555,0.589">
+   <div class="frame"><img src="img/shapla-wedding.jpg" alt="শাপলা বিলের পাড়ে ফুলের মণ্ডপের নিচে মালাবদল করছে যুগল, পাশে ঢাকের আসর আর বসা অতিথিরা, জলের ধারে সাজানো ছোট্ট নৌকা আর গোলাপি ফুলের বিল" width="640" height="800" loading="lazy" decoding="async"></div>
+   <p class="cap"><b>এবার বিল-পাড়েই মালাবদল</b>যে বিলে আটকে যাওয়া নৌকা থেকে শুরু হয়েছিল গল্পটা, সেই বিলের পাড়েই এবার শুভদৃষ্টি, মালাবদল আর সপ্তপদী — শাপলা আর গাঁদায় সাজানো মণ্ডপ, ভোরের হাওয়ায় দুলতে থাকা ফুল, আর সানাইয়ের সুরে ধীরে ধীরে কুয়াশা সরে যাওয়া বিলটাই হবে সবার সাক্ষী।</p>
+  </section>
+  <section class="obj bannerWrap" style="left:1225vw" data-ev="holud" data-r="0.655,0.689"><article class="banner"><p class="orn">✦ 🪷 ✦</p><h3>🌼 গায়ে হলুদ</h3><p>১৮ ফেব্রুয়ারি ২০২৭, বিকেল ৪টা<br>কনের বাড়ি, সাতলা, বরিশাল</p></article></section>
+  <section class="obj bannerWrap" style="left:1345vw" data-ev="biye" data-r="0.725,0.759"><article class="banner"><p class="orn">✦ 🪷 ✦</p><h3>💍 শুভবিবাহ</h3><p>২০ ফেব্রুয়ারি ২০২৭, ভোর ৬টা<br>শাপলা বিলের পাড়, সাতলা, বরিশাল</p></article></section>
+  <section class="obj bannerWrap" style="left:1465vw" data-ev="boubhat" data-r="0.795,0.829"><article class="banner"><p class="orn">✦ 🪷 ✦</p><h3>🍽️ বৌভাত</h3><p>২২ ফেব্রুয়ারি ২০২৭, দুপুর ১টা<br>বরের বাড়ি, বরিশাল</p></article></section>
+  <section class="obj countBoard" style="left:1585vw" data-r="0.865,0.9">
+   <h2>বিয়ের আর বাকি</h2>
+   <div id="count"><div><b id="cd">–</b><span>দিন</span></div><div><b id="ch">–</b><span>ঘণ্টা</span></div><div><b id="cm">–</b><span>মিনিট</span></div><div><b id="cs">–</b><span>সেকেন্ড</span></div></div>
+   <p style="margin-bottom:16px">কুয়াশা সরতে শুরু করেছে, নৌকা ঘাটে বাঁধা — বিল-পাড়ে আপনার জায়গাটা রাখা আছে, আসছেন তো?</p>
+   <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Satla+Shapla+Bil+Uzirpur+Barishal" target="_blank" rel="noopener">📍 Venue-র Map দেখুন</a>
+  </section>
+  <section class="obj closing" style="left:1750vw" data-r="0.945,0.99">
+   <p class="serif" style="color:var(--glow);font-weight:700">✦ শাপলা বিলে দেখা হচ্ছে, ভোরের আলোয় ✦</p>
+   <h2>শিশির ও শাপলা</h2>
+   <p>২০ ফেব্রুয়ারি ২০২৭ · শাপলা বিলের পাড়, সাতলা, বরিশাল<br>আপনি এলেই এই ভোরের গল্পটা পূর্ণ হবে — বিল-পাড়ে আপনার জায়গা তোলা থাকবে।</p>
+   <div class="actions"><button class="btn" type="button" id="openRsvp">RSVP — আসছেন তো?</button><button class="btn green" type="button" id="again">আবার বিলের শুরুতে ↺</button></div>
+   <p class="small">Signature demo invitation · তৈরি <b>Atithi</b> — প্রতিটি অতিথির জন্য আলাদা নিমন্ত্রণ</p>
+  </section>
+ </main>
+ <div class="layer near" id="near" aria-hidden="true"></div>
+</div>
+<div class="glowLayer" id="glowLayer" aria-hidden="true"></div><div class="petals" id="petals" aria-hidden="true"></div>
+<div id="progress" aria-hidden="true"><div id="progressFill"></div><div id="progressDot">🛶</div></div>
+<p class="hint" id="hint">সোয়াইপ করে বিল পেরিয়ে বিল-পাড়ের আসরে যান <span class="arr">→</span></p>
+<div class="cover" id="cover">
+ <div class="coverHalf left" aria-hidden="true"></div><div class="coverHalf right" aria-hidden="true"></div><div class="valance" aria-hidden="true"></div>
+ <div class="coverContent"><p class="om">শ্রী শ্রী প্রজাপতয়ে নমঃ</p><p class="guest" id="guestB"></p>
+ <h1>শিশির <span>ও</span> শাপলা</h1><p class="tag">শাপলা বিলের ভোর<br>আপনাকে তাঁদের শুভবিবাহে আমন্ত্রণ জানাচ্ছেন</p>
+ <p class="dateLine">২০ ফেব্রুয়ারি ২০২৭ · শাপলা বিলের পাড়, সাতলা, বরিশাল</p>
+ <button id="openBtn" type="button">নৌকায় উঠুন 🪷</button><p class="openSub">উঠে সোয়াইপ করে বিল পেরিয়ে বিল-পাড়ের আসরে যান</p></div>
+</div>
+<div class="overlay" id="rsvpBox" role="dialog" aria-modal="true" aria-label="উপস্থিতি জানান">
+ <div class="dialog"><button class="close" type="button" id="closeRsvp" aria-label="বন্ধ করুন">✕</button>
+ <h2>আসছেন তো?</h2><p class="sub">জানিয়ে দিন, বিল-পাড়ে আপনার জায়গাটা রেখে দেবো।</p>
+ <form id="rsvpForm"><label for="fName">আপনার নাম</label><input id="fName" required autocomplete="name">
+ <label for="fCome">আসবেন তো?</label><select id="fCome"><option value="আসবো">হ্যাঁ, আসবো</option><option value="আসতে পারবো না">দুঃখিত, আসতে পারবো না</option></select>
+ <label for="fGuests">কতজন আসবেন?</label><select id="fGuests"></select>
+ <label for="fNote">শুভেচ্ছা বার্তা (ঐচ্ছিক)</label><textarea id="fNote" rows="2"></textarea>
+ <button class="btn" type="submit">WhatsApp-এ RSVP পাঠান</button></form></div>
+</div>
+<script>
+(function(){"use strict";
+var $=function(id){return document.getElementById(id)};
+var q=new URLSearchParams(location.search),guestName=(q.get('name')||'').trim().slice(0,60);
+var wanted=(q.get('events')||'').split(',').filter(Boolean),seats=parseInt(q.get('seats')||'0',10);
+if(guestName){['guestA','guestB'].forEach(function(id){var g=$(id);g.textContent='প্রিয় '+guestName+', এই নিমন্ত্রণটি শুধু আপনার জন্য।';g.classList.add('show')});$('fName').value=guestName}
+if(wanted.length)document.querySelectorAll('[data-ev]').forEach(function(el){if(wanted.indexOf(el.dataset.ev)<0)el.style.display='none'});
+var guestSel=$('fGuests'),cap=seats>0?Math.min(seats,10):6;
+for(var i=1;i<=cap;i++){var o=document.createElement('option');o.value=i;o.textContent=i+' জন';guestSel.appendChild(o)}
+var weddingAt=new Date('2027-02-20T06:00:00+06:00').getTime();
+function tick(){var s=Math.max(0,Math.floor((weddingAt-Date.now())/1000));
+ $('cd').textContent=Math.floor(s/86400);$('ch').textContent=Math.floor(s%86400/3600);
+ $('cm').textContent=Math.floor(s%3600/60);$('cs').textContent=s%60}
+tick();setInterval(tick,1000);
+function make(tag,cls,parent){var d=document.createElement(tag);if(cls)d.className=cls;parent.appendChild(d);return d}
+var x,d;
+for(x=90;x<=950;x+=215){d=make('div','farBoat',$('farBoats'));d.style.left=x+'vw';d.innerHTML='<i></i>';d.style.animationDelay=(-(x%7)*.7)+'s';if(x%430<215)d.style.transform='scale(.72)'}
+for(i=0;i<16;i++){d=make('div','egret',$('egrets'));d.style.left=((i*127)%970)+'vw';d.style.top=(8+(i*19)%30)+'dvh';d.style.animationDuration=(3.4+(i%5)*.8)+'s';d.style.animationDelay=(-(i%9)*.5)+'s'}
+var decor=$('decor');
+for(x=140;x<=1760;x+=46){d=make('div','obj lantern',decor);d.style.left=x+'vw';d.style.top=((x/46)%2?'4.9dvh':'10.3dvh');d.innerHTML='<i></i>';d.firstChild.style.animationDelay=(-(x%7)*.18)+'s'}
+for(x=235;x<=1740;x+=155){d=make('div','obj reed',decor);d.style.left=x+'vw';d.style.height=(240+(x%4)*60)+'px';d.style.animationDelay=(-(x%7)*.6)+'s'}
+for(x=310;x<=1700;x+=280){d=make('div','obj boat',decor);d.style.left=x+'vw';d.innerHTML='<i></i>';d.style.animationDelay=(-(x%6)*.6)+'s'}
+for(x=205;x<=1745;x+=92){d=make('div','obj lily',decor);d.style.left=x+'vw';d.innerHTML='<i></i>';d.style.animationDuration=(3.8+(x%5)*.5)+'s';d.style.animationDelay=(-(x%6)*.4)+'s';if(x%276<92)d.style.width='44px'}
+for(x=260;x<=1730;x+=140){d=make('div','obj basket',decor);d.style.left=x+'vw';d.style.animationDelay=(-(x%6)*.6)+'s'}
+for(x=150;x<=2380;x+=250){var kind=(x/250|0)%3;d=make('div',kind===0?'nearReed':kind===1?'nearPad':'nearLamp',$('near'));d.style.left=x+'vw';if(kind===2)d.style.top=(6+(x%3)*5)+'dvh'}
+for(i=0;i<13;i++){d=make('div','petal',$('petals'));var ls=10+(i*7)%12;d.style.width=ls+'px';d.style.height=ls+'px';d.style.left=((i*71)%96)+'vw';d.style.animationDuration=(9+(i*13)%8)+'s';d.style.animationDelay=(-(i*1.7))+'s'}
+for(i=0;i<24;i++){d=make('div','mote',$('glowLayer'));var ms=3+(i*3)%5;d.style.width=ms+'px';d.style.height=ms+'px';d.style.left=((i*61)%97)+'vw';d.style.top=(34+(i*17)%52)+'dvh';d.style.animationDuration=(8+(i*11)%7)+'s';d.style.animationDelay=(-(i*1.3))+'s'}
+var MAX=1700,stage=$('stage'),mid=$('mid'),far=$('far'),near=$('near'),hint=$('hint');
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var pos=0,goal=0,speed=0,drag=null,isOpen=false,modal=false,tween=null,hintDone=false;
+var reveals=[].slice.call(document.querySelectorAll('[data-r]')).map(function(el){var r=el.dataset.r.split(',').map(Number);return{el:el,a:r[0],b:r[1]}});
+function clamp(v,a,b){return v<a?a:v>b?b:v}
+function ease(t){t=clamp(t,0,1);return t*t*(3-2*t)}
+var lastT=performance.now();
+function frame(now){var dt=Math.min(50,now-lastT);lastT=now;
+ if(tween){var k=clamp((now-tween.s)/tween.d,0,1);pos=tween.f+(tween.t-tween.f)*ease(k);goal=pos;if(k>=1)tween=null}
+ else if(!drag){if(speed){pos+=speed*dt;speed*=Math.pow(.94,dt/16);if(Math.abs(speed)<1e-7)speed=0;if(pos<0||pos>1){pos=clamp(pos,0,1);speed=0}goal=pos}
+  else pos+=(goal-pos)*(reduced?1:1-Math.pow(.0018,dt/1000))}
+ var cam=pos*MAX;
+ mid.style.transform='translate3d('+(-cam)+'vw,0,0)';
+ far.style.transform='translate3d('+(-cam*.52)+'vw,0,0)';
+ near.style.transform='translate3d('+(-cam*1.34)+'vw,0,0)';
+ var p=clamp(pos,0,1);
+ $('progressFill').style.transform='scaleX('+p+')';
+ $('progressDot').style.transform='translate(calc('+(p*88)+'vw - 50%),-50%)';
+ for(var j=0;j<reveals.length;j++){var r=reveals[j],t=ease((pos-r.a)/(r.b-r.a));
+  r.el.style.opacity=t;r.el.style.transform='translateX(-50%) translateY('+((1-t)*26)+'px)'}
+ requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+function hideHint(){if(!hintDone&&pos>.02){hintDone=true;hint.classList.remove('show')}}
+stage.addEventListener('wheel',function(e){if(!isOpen||modal)return;e.preventDefault();
+ var delta=clamp((Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY)*(e.deltaMode===1?16:1),-160,160);
+ tween=null;speed=0;goal=clamp(clamp(goal+delta*.000075,pos-.06,pos+.06),0,1);hideHint()},{passive:false});
+stage.addEventListener('pointerdown',function(e){if(!isOpen||modal||drag)return;
+ if(e.target.closest('button,a,input,select,textarea'))return;
+ tween=null;speed=0;goal=pos;drag={id:e.pointerId,x:e.clientX,p:pos,trail:[{x:e.clientX,t:performance.now()}]};
+ stage.setPointerCapture(e.pointerId);stage.classList.add('drag')});
+stage.addEventListener('pointermove',function(e){if(!drag||e.pointerId!==drag.id)return;
+ var raw=drag.p-((e.clientX-drag.x)/innerWidth)*.072;
+ pos=raw<0?raw*.22:raw>1?1+(raw-1)*.22:raw;goal=pos;
+ var now=performance.now();drag.trail.push({x:e.clientX,t:now});
+ while(drag.trail.length>2&&now-drag.trail[0].t>120)drag.trail.shift();hideHint()});
+function endDrag(e){if(!drag||e.pointerId!==drag.id)return;stage.classList.remove('drag');
+ var tr=drag.trail,lastP=tr[tr.length-1],now=performance.now();
+ if(!reduced&&now-lastP.t<70&&tr.length>1){var f=tr[0];
+  for(var j=tr.length-1;j>=0;j--){if(lastP.t-tr[j].t>95)break;f=tr[j]}
+  var dt2=lastP.t-f.t;if(dt2>=16)speed=clamp(-(lastP.x-f.x)/dt2/innerWidth*.072,-.00045,.00045)}
+ drag=null;if(pos<0||pos>1)tween={f:pos,t:clamp(pos,0,1),s:performance.now(),d:650}}
+stage.addEventListener('pointerup',endDrag);stage.addEventListener('pointercancel',endDrag);
+addEventListener('keydown',function(e){if(!isOpen||modal)return;
+ if(e.key==='ArrowRight'||e.key===' '){goal=clamp(goal+.045,0,1);hideHint()}
+ if(e.key==='ArrowLeft')goal=clamp(goal-.045,0,1)});
+$('openBtn').addEventListener('click',function(){var c=$('cover');c.classList.add('opening');isOpen=true;
+ document.body.classList.add('opened');hint.classList.add('show');
+ setTimeout(function(){c.style.display='none'},1400)});
+$('again').addEventListener('click',function(){tween={f:pos,t:0,s:performance.now(),d:reduced?1:2200}});
+var box=$('rsvpBox');
+$('openRsvp').addEventListener('click',function(){box.classList.add('show');modal=true});
+$('closeRsvp').addEventListener('click',function(){box.classList.remove('show');modal=false});
+box.addEventListener('click',function(e){if(e.target===box){box.classList.remove('show');modal=false}});
+$('rsvpForm').addEventListener('submit',function(e){e.preventDefault();
+ var msg='নমস্কার, আমি '+$('fName').value+'। শিশির ও শাপলার বিয়েতে '+$('fCome').value+'। আমরা '+guestSel.value+' জন আসবো।';
+ var note=$('fNote').value.trim();if(note)msg+='\nশুভেচ্ছা: '+note;
+ window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank')});
+})();
+</script></body></html>
