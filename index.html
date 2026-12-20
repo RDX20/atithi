@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atithi — প্রতিটি অতিথির জন্য আলাদা নিমন্ত্রণ | Digital Wedding Invitation</title>
+<meta name="description" content="Atithi — premium digital wedding invitation website. প্রতিটি অতিথির জন্য আলাদা personal link, event ও seat control, countdown, venue map, music ও RSVP. Standard ৳990 থেকে।">
+<meta property="og:title" content="Atithi — প্রতিটি অতিথির জন্য আলাদা নিমন্ত্রণ">
+<meta property="og:description" content="Digital wedding invitation with personal guest links, event & seat control, countdown, map, music and RSVP. Standard ৳990 থেকে।">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>">
+<style>
+:root{--maroon:#5c1220;--maroon2:#7a1c2e;--gold:#c9a24b;--gold2:#e8cf8f;--cream:#fbf6ec;--cream2:#fff8ea;--ink:#2b2118;--muted:#7a6a58;--line:#eadfc8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Noto Serif Bengali','Hind Siliguri',serif;background:var(--cream);color:var(--ink);line-height:1.65}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:50;background:rgba(92,18,32,.96);backdrop-filter:blur(6px);border-bottom:2px solid var(--gold)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.logo{color:#f7ead2;font-size:24px;letter-spacing:1px;text-decoration:none}
+.logo span{color:var(--gold)}
+nav .links a{color:#ecdcc0;text-decoration:none;margin-left:20px;font-size:15px}
+nav .links a:hover{color:var(--gold2)}
+nav .cta{background:var(--gold);color:#3a2405!important;padding:8px 18px;border-radius:999px;font-weight:bold}
+@media(max-width:680px){nav .links a:not(.cta){display:none}}
+header{background:linear-gradient(160deg,var(--maroon),var(--maroon2) 60%,#8a2438);color:#f7ead2;text-align:center;padding:84px 20px 72px;border-bottom:4px solid var(--gold);position:relative;overflow:hidden}
+header:before{content:"✦ ✦ ✦";position:absolute;top:22px;left:0;right:0;color:rgba(201,162,75,.5);letter-spacing:14px;font-size:14px}
+header .small{letter-spacing:3px;text-transform:uppercase;font-size:12px;color:var(--gold2)}
+header h1{font-size:clamp(34px,6vw,58px);font-weight:normal;margin:16px 0 12px;line-height:1.25}
+header .tag{font-size:clamp(17px,2.6vw,21px);color:var(--gold2);margin-bottom:14px}
+header p{max-width:660px;margin:0 auto;color:#ecdcc0}
+.btn{display:inline-block;margin-top:28px;background:var(--gold);color:#3a2405;padding:14px 32px;border-radius:999px;text-decoration:none;font-weight:bold;border:none;cursor:pointer;font-size:16px;font-family:inherit}
+.btn:hover{background:var(--gold2)}
+.btn.ghost{background:transparent;color:#f7ead2;border:1px solid var(--gold);margin-left:10px}
+.btn.ghost:hover{background:rgba(201,162,75,.15)}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:34px}
+.hero-points span{border:1px solid rgba(201,162,75,.55);color:#f2e3c4;border-radius:999px;padding:6px 16px;font-size:14px}
+section{padding:64px 0}
+section.alt{background:var(--cream2)}
+h2{text-align:center;font-size:clamp(26px,4vw,34px);font-weight:normal;color:var(--maroon);margin-bottom:8px}
+.orn{text-align:center;color:var(--gold);letter-spacing:10px;margin-bottom:14px}
+.sub{text-align:center;color:var(--muted);max-width:660px;margin:0 auto 38px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 6px 22px rgba(92,18,32,.06)}
+.card .ico{font-size:28px;margin-bottom:10px}
+.card h3{color:var(--maroon);font-weight:normal;font-size:21px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.feature-main{background:linear-gradient(150deg,var(--maroon),var(--maroon2));color:#f7ead2;border-radius:20px;padding:40px;margin-bottom:22px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+@media(max-width:760px){.feature-main{grid-template-columns:1fr;padding:28px}}
+.feature-main h3{font-size:clamp(22px,3.4vw,30px);font-weight:normal;color:#fff;margin-bottom:12px}
+.feature-main p{color:#ecdcc0}
+.feature-main ul{margin-top:14px}
+.feature-main li{color:#f2e3c4}
+.example{background:rgba(255,248,234,.08);border:1px solid rgba(201,162,75,.5);border-radius:14px;padding:20px;font-size:15px}
+.example b{color:var(--gold2)}
+.example .row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed rgba(201,162,75,.35)}
+.example .row:last-child{border-bottom:none}
+.demo{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.demo .top{height:130px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;text-align:center;padding:16px}
+.demo .body{padding:20px;flex:1;display:flex;flex-direction:column}
+.demo .body p{flex:1}
+.demo a{display:inline-block;margin-top:14px;color:var(--maroon);font-weight:bold;text-decoration:none;border-bottom:2px solid var(--gold);align-self:flex-start}
+.badge{display:inline-block;background:var(--cream2);border:1px solid var(--line);color:var(--maroon);border-radius:999px;padding:2px 12px;font-size:12px;margin-bottom:10px;align-self:flex-start}
+.price{font-size:36px;color:var(--maroon);margin:8px 0 2px}
+.price small{font-size:14px;color:var(--muted)}
+ul{list-style:none;margin-top:14px}
+li{padding:5px 0 5px 24px;position:relative;font-size:15px}
+li:before{content:"✦";position:absolute;left:0;color:var(--gold)}
+li.off{color:#b7a88f}
+li.off:before{content:"—";color:#cbbd9d}
+.pop{border:2px solid var(--gold);position:relative;transform:scale(1.02)}
+@media(max-width:760px){.pop{transform:none}}
+.tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:#3a2405;font-size:12px;font-weight:bold;padding:3px 14px;border-radius:999px;letter-spacing:1px;white-space:nowrap}
+.pkg-btn{display:block;text-align:center;margin-top:20px;background:var(--maroon);color:#f7ead2;padding:12px;border-radius:999px;text-decoration:none;font-weight:bold}
+.pkg-btn:hover{background:var(--maroon2)}
+.pop .pkg-btn{background:var(--gold);color:#3a2405}
+.note{text-align:center;color:var(--muted);max-width:720px;margin:30px auto 0;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;text-align:center}
+.steps .n{width:46px;height:46px;line-height:46px;border-radius:50%;background:var(--maroon);color:#f7ead2;margin:0 auto 12px;font-size:19px;border:2px solid var(--gold)}
+.steps h3{color:var(--maroon);font-weight:normal;margin-bottom:6px}
+.steps p{color:var(--muted);font-size:15px}
+.faq{max-width:760px;margin:0 auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;color:var(--maroon);font-size:17px}
+details p{color:var(--muted);margin-top:10px;font-size:15px}
+form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px;max-width:660px;margin:0 auto;box-shadow:0 6px 22px rgba(92,18,32,.06)}
+label{display:block;font-size:14px;color:var(--maroon);margin:16px 0 5px}
+label:first-child{margin-top:0}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d9c9a8;border-radius:10px;font:inherit;background:#fffdf7;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+#out{display:none;margin-top:20px;background:var(--cream);border:1px dashed var(--gold);border-radius:12px;padding:16px;white-space:pre-wrap;font-size:14px}
+form .btn{width:100%}
+#copy{display:none}
+footer{background:var(--maroon);color:#ecdcc0;text-align:center;padding:44px 20px;border-top:4px solid var(--gold)}
+footer .flogo{font-size:26px;color:#f7ead2}
+footer .flogo span{color:var(--gold)}
+footer a{color:var(--gold2)}
+footer p{margin-top:8px;font-size:15px}
+@media(max-width:560px){.btn.ghost{margin-left:0}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#">Atithi<span>.</span></a>
+    <div class="links">
+      <a href="#features">সুবিধা</a>
+      <a href="#demos">Demo</a>
+      <a href="#packages">Package</a>
+      <a href="#faq">জিজ্ঞাসা</a>
+      <a class="cta" href="#order">Order করুন</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="small">Atithi • Digital Wedding Invitation</div>
+  <h1>আপনার বিয়ের নিমন্ত্রণ,<br>এবার একটি সুন্দর ওয়েবসাইটে</h1>
+  <div class="tag">প্রতিটি অতিথির জন্য আলাদা নিমন্ত্রণ</div>
+  <p>কাগজের কার্ডের বদলে WhatsApp / Messenger-এ পাঠান একটি প্রিমিয়াম invitation link — ছবি, গান, countdown, venue map, RSVP আর প্রতিটি অতিথির জন্য আলাদা personal link সহ। কোনো app লাগবে না, link খুললেই চলবে।</p>
+  <a class="btn" href="#order">Order শুরু করুন</a>
+  <a class="btn ghost" href="#demos">Demo দেখুন</a>
+  <div class="hero-points">
+    <span>✦ Personal guest link</span>
+    <span>✦ Event ও seat control</span>
+    <span>✦ ২৪–৪৮ ঘণ্টায় delivery</span>
+    <span>✦ বাংলা + English</span>
+    <span>✦ ৳990 থেকে শুরু</span>
+  </div>
+</header>
+
+<section id="features">
+  <div class="wrap">
+    <h2>কেন Atithi আলাদা?</h2>
+    <div class="orn">✦ ✦ ✦</div>
+    <p class="sub">শুধু সুন্দর কার্ড নয় — অতিথি ব্যবস্থাপনাসহ সম্পূর্ণ digital invitation। অন্যরা যেখানে একটি link সবাইকে পাঠায়, Atithi-তে প্রতিটি অতিথি পান নিজের জন্য সাজানো নিমন্ত্রণ।</p>
+
+    <div class="feature-main">
+      <div>
+        <h3>প্রতিটি অতিথির জন্য আলাদা personal link</h3>
+        <p>আপনি ঠিক করে দেবেন কে কোন অনুষ্ঠানে আমন্ত্রিত — শুধু বিয়ে, শুধু বৌভাত, নাকি সব অনুষ্ঠানে — আর প্রতিটি পরিবার থেকে কয়জন আসতে পারবেন। অতিথি নিজের link খুললে শুধু তাঁর আমন্ত্রিত অনুষ্ঠানগুলোই দেখবেন, RSVP-ও থাকবে বরাদ্দ আসনের সীমার মধ্যে।</p>
+        <ul>
+          <li>অতিথির নামসহ personal link</li>
+          <li>Event control — কে কোথায় আমন্ত্রিত</li>
+          <li>Seat control — পরিবারপ্রতি আসন বরাদ্দ</li>
+          <li>RSVP বরাদ্দ আসনের বেশি নেবে না</li>
+        </ul>
+      </div>
+      <div class="example">
+        <b>উদাহরণ</b>
+        <div class="row"><span>রহিম চাচার পরিবার</span><span>বিয়ে + বৌভাত • ৪ জন</span></div>
+        <div class="row"><span>অফিসের সহকর্মীরা</span><span>শুধু বৌভাত • ১ জন</span></div>
+        <div class="row"><span>কনের মামাবাড়ি</span><span>গায়ে হলুদ + বিয়ে • ৬ জন</span></div>
+        <div class="row"><span>প্রবাসী আত্মীয়</span><span>সব অনুষ্ঠান • ২ জন</span></div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card"><div class="ico">🗓️</div><h3>Countdown ও Venue Map</h3><p>বিয়ের countdown, প্রতিটি অনুষ্ঠানের তারিখ-সময় আর venue-র Google Map direction — অতিথি এক tap-এ পথ খুঁজে পাবেন।</p></div>
+      <div class="card"><div class="ico">📸</div><h3>Photo Gallery ও গান</h3><p>আপনাদের ছবির gallery আর পছন্দের গান বাজবে invitation খুললেই — কার্ডটা হয়ে উঠবে একটি ছোট্ট অভিজ্ঞতা।</p></div>
+      <div class="card"><div class="ico">🪔</div><h3>হিন্দু ও মুসলিম — দুই design-ই</h3><p>ঐতিহ্যবাহী বাংলা হিন্দু বিয়ের design থেকে রাজকীয় maroon-gold — বাংলা ও English দুই ভাষাতেই পাওয়া যায়।</p></div>
+      <div class="card"><div class="ico">💬</div><h3>WhatsApp-এই পাঠানো যায়</h3><p>Print, courier, হাতে হাতে পৌঁছানোর ঝামেলা নেই। দেশে-বিদেশে সব অতিথির কাছে মুহূর্তে পৌঁছে যাবে।</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="demos" class="alt">
+  <div class="wrap">
+    <h2>Demo দেখুন</h2>
+    <div class="orn">✦ ✦ ✦</div>
+    <p class="sub">নিচের demo গুলোতে sample নাম ব্যবহার করা হয়েছে। আপনার বিয়েতে আপনার নাম, ছবি, তারিখ ও venue বসবে — ফোনে খুলে দেখুন, অতিথিরা ঠিক এভাবেই দেখবেন।</p>
+    <div class="grid">
+      <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#5c1220,#8a2438)">Royal Maroon &amp; Gold</div><div class="body"><span class="badge">সবচেয়ে জনপ্রিয়</span><h3>Classic Royal</h3><p>মেরুন ও সোনালি রাজকীয় design — seal খোলা, পাপড়ি ঝরা আর music সহ।</p><a href="demos/royal-maroon.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
+      <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#0d4d33,#177a52)">Emerald &amp; Gold</div><div class="body"><span class="badge">মার্জিত</span><h3>Emerald Classic</h3><p>সবুজ ও সোনালি মার্জিত design — হলুদ, বিয়ে, বৌভাতের schedule সহ।</p><a href="demos/emerald.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
+      <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#8a2b12,#c1552b)">হিন্দু বাংলা — Standard</div><div class="body"><span class="badge">ঐতিহ্যবাহী</span><h3>Hindu Standard</h3><p>শ্রী শ্রী প্রজাপতয়ে নমঃ থেকে শুরু ঐতিহ্যবাহী বাংলা হিন্দু বিয়ের invitation।</p><a href="demos/hindu-standard.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
+      <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#6d0f2b,#a11c44)">হিন্দু বাংলা — Premium</div><div class="body"><span class="badge">Premium</span><h3>Hindu Premium</h3><p>Gallery, music ও বাংলা/English toggle সহ premium হিন্দু বিয়ের version।</p><a href="demos/hindu-premium.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
+      <div class="card demo"><div class="top" style="background:linear-gradient(140deg,#3d2b5c,#7a4a8a)">Signature Scroll</div><div class="body"><span class="badge">Signature</span><h3>Signature Story</h3><p>পাশাপাশি scroll করা আঁকা গল্পের মতো custom invitation — সবচেয়ে premium অভিজ্ঞতা।</p><a href="demos/signature-haveli.html" target="_blank" rel="noopener">Demo খুলুন →</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="packages">
+  <div class="wrap">
+    <h2>Package ও মূল্য</h2>
+    <div class="orn">✦ ✦ ✦</div>
+    <p class="sub">সব package-এই personal guest link, gallery, music আর বাংলা/English অন্তর্ভুক্ত। অন্যরা যেগুলোর জন্য আলাদা টাকা নেয়, Atithi-তে সেগুলোর অনেক কিছুই FREE।</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Standard</h3>
+        <div class="price">৳990</div>
+        <ul>
+          <li>১টি ready design, নাম/তারিখ/venue/ছবি বসানো</li>
+          <li>Countdown + venue map + music</li>
+          <li>Photo gallery (১০টি ছবি) + বাংলা/English</li>
+          <li>Personal guest link (৫০ অতিথি পর্যন্ত) + RSVP</li>
+          <li>Colour change FREE</li>
+          <li>Save-the-Date image FREE</li>
+          <li>২ বার correction free</li>
+          <li>Delivery ২৪–৪৮ ঘণ্টা</li>
+        </ul>
+        <a class="pkg-btn" href="#order" data-pkg="Standard — ৳990">Standard order করুন</a>
+      </div>
+      <div class="card pop">
+        <div class="tag">সবচেয়ে জনপ্রিয়</div>
+        <h3>Premium</h3>
+        <div class="price">৳1,490</div>
+        <ul>
+          <li><strong>Design customize included</strong> — colour, layout, লেখার style</li>
+          <li><strong>Event ও seat control</strong> — কে কোন অনুষ্ঠানে, কয়জন</li>
+          <li>Personal guest link (২০০ অতিথি পর্যন্ত) + RSVP</li>
+          <li>Gallery (২০টি ছবি) + music + বাংলা/English</li>
+          <li>Print card-এর জন্য QR code FREE</li>
+          <li>WhatsApp status / Save-the-Date image FREE</li>
+          <li>অতিথিদের পাঠানোর ready message FREE</li>
+          <li>৩ বার correction free, delivery ২ দিন</li>
+        </ul>
+        <a class="pkg-btn" href="#order" data-pkg="Premium — ৳1,490">Premium order করুন</a>
+      </div>
+      <div class="card">
+        <h3>Signature</h3>
+        <div class="price">৳2,990<small> থেকে</small></div>
+        <ul>
+          <li>Full custom scroll-story design</li>
+          <li>আপনাদের গল্প অনুযায়ী সাজানো</li>
+          <li>সব Premium সুবিধা অন্তর্ভুক্ত</li>
+          <li>Video invitation reel FREE</li>
+          <li>Print-ready PDF card FREE</li>
+          <li>সম্পূর্ণ guest list তৈরি করে দেওয়া FREE</li>
+          <li>Priority delivery</li>
+          <li>৫ বার correction free</li>
+        </ul>
+        <a class="pkg-btn" href="#order" data-pkg="Signature — ৳2,990 থেকে">Signature order করুন</a>
+      </div>
+    </div>
+    <p class="note">Add-on শুধু দুটি ক্ষেত্রে: custom domain (নিজের নামের link, domain খরচ আলাদা) আর same-day rush delivery। Payment: শুরুতে ৫০% advance, বাকি ৫০% preview পছন্দ হওয়ার পর — final guest link হাতে পাওয়ার আগে।</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>কীভাবে order করবেন</h2>
+    <div class="orn">✦ ✦ ✦</div>
+    <p class="sub">মাত্র ৪টি ধাপ — বাকি সব কাজ আমাদের।</p>
+    <div class="steps">
+      <div><div class="n">1</div><h3>Package বাছুন</h3><p>Demo দেখে পছন্দের design ও package ঠিক করুন, নিচের form-এ order message তৈরি করুন।</p></div>
+      <div><div class="n">2</div><h3>তথ্য পাঠান</h3><p>নাম, তারিখ, venue, ছবি ও অনুষ্ঠানের তালিকা পাঠান — আমরা সাজিয়ে নেব।</p></div>
+      <div><div class="n">3</div><h3>Preview দেখুন</h3><p>আপনার invitation-এর preview link পাবেন, correction থাকলে জানাবেন।</p></div>
+      <div><div class="n">4</div><h3>অতিথিদের পাঠান</h3><p>Final link ও প্রতিটি অতিথির personal link WhatsApp-এ পাঠিয়ে দিন।</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>সাধারণ জিজ্ঞাসা</h2>
+    <div class="orn">✦ ✦ ✦</div>
+    <div class="faq">
+      <details><summary>অতিথিদের কি কোনো app install করতে হবে?</summary><p>না। Invitation একটি সাধারণ web link — WhatsApp বা Messenger থেকে tap করলেই ফোনের browser-এ খুলবে। Android, iPhone সব ফোনেই চলবে।</p></details>
+      <details><summary>Personal guest link কীভাবে কাজ করে?</summary><p>প্রতিটি অতিথি বা পরিবারের জন্য আলাদা link তৈরি হয়, যেখানে তাঁর নাম, আমন্ত্রিত অনুষ্ঠান ও বরাদ্দ আসন সংখ্যা থাকে। আপনি link গুলোর তালিকা পাবেন — যার link তাকেই WhatsApp-এ পাঠাবেন। RSVP বরাদ্দ আসনের বেশি নেবে না।</p></details>
+      <details><summary>কত দিনে delivery পাব?</summary><p>Standard ২৪–৪৮ ঘণ্টা, Premium সাধারণত ২ দিন, Signature priority delivery। তথ্য ও ছবি যত তাড়াতাড়ি পাব, কাজ তত তাড়াতাড়ি শুরু হবে। Same-day rush delivery add-on হিসেবে পাওয়া যায়।</p></details>
+      <details><summary>নিজের পছন্দের গান ও ছবি দেওয়া যাবে?</summary><p>অবশ্যই। আপনার পছন্দের গান পাঠিয়ে দিলে সেটাই বসবে, না থাকলে আমরা মানানসই গান বেছে দেব। ছবি original quality-তে পাঠালে সবচেয়ে ভালো দেখাবে।</p></details>
+      <details><summary>Print করা কার্ডের সাথে ব্যবহার করা যাবে?</summary><p>হ্যাঁ। Premium ও Signature package-এ print card-এর জন্য QR code FREE — কার্ডে QR ছাপালে অতিথি scan করেই digital invitation খুলতে পারবেন। Signature-এ print-ready PDF-ও FREE।</p></details>
+      <details><summary>Payment কীভাবে করব?</summary><p>শুরুতে ৫০% advance, বাকি ৫০% preview দেখে পছন্দ হওয়ার পর। Payment method order confirm করার সময় জানিয়ে দেওয়া হবে।</p></details>
+      <details><summary>ভুল হলে correction করা যাবে?</summary><p>হ্যাঁ — Standard-এ ২ বার, Premium-এ ৩ বার, Signature-এ ৫ বার correction সম্পূর্ণ free। নাম, তারিখ, venue যেকোনো তথ্য ঠিক করে দেওয়া যাবে।</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="order" class="alt">
+  <div class="wrap">
+    <h2>Order শুরু করুন</h2>
+    <div class="orn">✦ ✦ ✦</div>
+    <p class="sub">নিচের তথ্য পূরণ করুন — একটি ready message তৈরি হয়ে যাবে। সেটি copy করে Messenger / WhatsApp-এ পাঠিয়ে দিলেই order শুরু।</p>
+    <form id="f">
+      <label>আপনার নাম</label><input id="name" required placeholder="যেমন: আরিফ হোসেন">
+      <label>WhatsApp / মোবাইল নম্বর</label><input id="phone" required placeholder="01XXXXXXXXX">
+      <label>Package</label>
+      <select id="pkg"><option>Standard — ৳990</option><option selected>Premium — ৳1,490</option><option>Signature — ৳2,990 থেকে</option><option>এখনো ঠিক করিনি, পরামর্শ চাই</option></select>
+      <label>পছন্দের demo / design</label>
+      <select id="demo"><option>Royal Maroon &amp; Gold</option><option>Emerald &amp; Gold</option><option>Hindu Standard</option><option>Hindu Premium</option><option>Signature Scroll</option><option>নিজের idea আছে</option></select>
+      <label>বিয়ের তারিখ</label><input id="date" type="date">
+      <label>আর কিছু জানাতে চাইলে</label><textarea id="note" rows="3" placeholder="যেমন: বৌভাত আলাদা দিনে, গান নিজের পছন্দের দিতে চাই..."></textarea>
+      <button class="btn" type="submit">Order message তৈরি করুন</button>
+      <div id="out"></div>
+      <button class="btn" type="button" id="copy">Message copy করুন</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="flogo">Atithi<span>.</span></div>
+  <p>প্রতিটি অতিথির জন্য আলাদা নিমন্ত্রণ</p>
+  <p>Digital wedding invitation — personal guest link, event ও seat control, RSVP</p>
+  <!-- ORDER CONTACT: replace with WhatsApp number / Messenger link before public launch -->
+  <p>প্রশ্ন থাকলে email করুন: <a href="mailto:contact@nyzoro.com">contact@nyzoro.com</a></p>
+  <p style="font-size:13px;color:#cbb28a">© 2026 Atithi</p>
+</footer>
+
+<script>
+document.querySelectorAll('[data-pkg]').forEach(a=>a.addEventListener('click',()=>{
+  document.getElementById('pkg').value=a.dataset.pkg;
+}));
+const f=document.getElementById('f'),out=document.getElementById('out'),copy=document.getElementById('copy');
+f.addEventListener('submit',e=>{e.preventDefault();
+const v=id=>document.getElementById(id).value.trim();
+out.textContent=`আসসালামু আলাইকুম / নমস্কার, আমি Atithi থেকে digital wedding invitation order করতে চাই।\n\nনাম: ${v('name')}\nWhatsApp: ${v('phone')}\nPackage: ${v('pkg')}\nপছন্দের design: ${v('demo')}\nবিয়ের তারিখ: ${v('date')||'পরে জানাবো'}\nবিস্তারিত: ${v('note')||'—'}\n\nপরবর্তী ধাপ জানাবেন, ধন্যবাদ।`;
+out.style.display='block';copy.style.display='block';copy.textContent='Message copy করুন';out.scrollIntoView({behavior:'smooth'});});
+copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(out.textContent);copy.textContent='Copy হয়েছে ✓ এখন Messenger / WhatsApp-এ paste করে পাঠান';}catch(e){copy.textContent='Copy হয়নি — message টি select করে copy করুন';}});
+</script>
+</body>
+</html>
